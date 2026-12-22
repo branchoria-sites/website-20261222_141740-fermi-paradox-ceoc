@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "freecode-20261222-s3-fermi-paradox",
+    "identity_source": "legacy_job_id",
+    "network": "unassigned",
+    "title": "Fermi Paradox",
+    "canonical_url": "https://fermi-paradox.branchoria.com",
+    "description": "Practical guides on Fermi Paradox, organized for fast browsing and comparison.",
+    "primary_focus_id": "",
+    "focus_ids": [],
+    "primary_topic_ids": [],
+    "primary_subject_ids": []
+  },
+  "release_id": "release-c1242d8eafcf2afdefaf",
+  "previous_release_id": "",
+  "generated_at": "2026-12-22T14:16:19Z",
+  "entity_entrypoints": [],
+  "pages": [
+    {
+      "id": "freecode-20261222-s3-fermi-paradox:page:6a74ec55ce34d11d3945d9e5",
+      "logical_id": "the-fermi-paradox-competing-explan-c8c6c8",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://fermi-paradox.branchoria.com/the-fermi-paradox-competing-explanations/",
+      "title": "Why Is the Galaxy Quiet? Testing the Fermi Paradox",
+      "summary": "The Fermi Paradox is not a logical contradiction but an argument from apparent silence: given the Galaxy’s age and size, and the apparent ordinariness of the Sun and Earth, where are the signs of other technological civilisations? No confirmed technosignature has been found.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "the-fermi-paradox-competing-explanations-and-obser"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:a66f7a89923e4bd12fee232c8d57afd59f1980a02954cb539e9f4d66e45d47b5",
+      "reconciliation_fingerprint": "sha256:116b3ca4bf9d53802b92b68132668881bbfa79989d41ac0b1f98a5b66f1f2ede",
+      "updated_at": "2026-12-22T14:16:07Z"
+    },
+    {
+      "id": "freecode-20261222-s3-fermi-paradox:page:7fa4871f4dea5d06e5140d01",
+      "logical_id": "the-fermi-paradox-competing-explan-c8c6c8-great-filter-bottleneck-35a235",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://fermi-paradox.branchoria.com/which-step-keeps-civilisations/",
+      "title": "Great Filter",
+      "summary": "The Great Filter asks whether cosmic silence reflects rarity at life's origin or a bottleneck that cuts technological civilisations short.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "freecode-20261222-s3-fermi-paradox:page:6a74ec55ce34d11d3945d9e5"
+      },
+      "tags": [
+        "the-fermi-paradox-competing-explanations-and-obser",
+        "great-filter"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:1a190f683ea79ce68aa09a53936269e5af9144a5f22ae4bee26fe2e167979c43",
+      "reconciliation_fingerprint": "sha256:363c1d5f4e59318d020a523c8411b65d6301144ba1fbe79de4aebe0074ba1889",
+      "updated_at": "2026-12-22T14:16:10Z"
+    },
+    {
+      "id": "freecode-20261222-s3-fermi-paradox:page:eef0bd4fe68d26a7836b04ac",
+      "logical_id": "the-fermi-paradox-competing-explan-c8c6c8:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "https://fermi-paradox.branchoria.com/the-fermi-paradox-competing-explanations-and-obser/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of The Fermi Paradox competing explanations and obser, covering Great Filter and SETI Limits.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "freecode-20261222-s3-fermi-paradox:page:6a74ec55ce34d11d3945d9e5"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:69c0fa9a8b815b3b659d903a1f382f422f8060dfa735ae8ed4eaf1af16441c2d",
+      "reconciliation_fingerprint": "sha256:1fc700fbbd224fbd9f302037e0afe9afa1bc6bc1f8668166af9dec21fddbc15d",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "freecode-20261222-s3-fermi-paradox:page:314c31b9f3e3d520de20a26f",
+      "logical_id": "the-fermi-paradox-competing-explan-c8c6c8-seti-null-result-limits-b51789",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://fermi-paradox.branchoria.com/what-do-decades-of-seti-null-results/",
+      "title": "SETI Limits",
+      "summary": "Decades of radio and optical SETI have found no confirmed signal, but each null result constrains only particular technologies and search windows.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "freecode-20261222-s3-fermi-paradox:page:6a74ec55ce34d11d3945d9e5"
+      },
+      "tags": [
+        "the-fermi-paradox-competing-explanations-and-obser",
+        "seti-limits"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:6bf4ffc41683d021a805d189eb4314f9e25f6480b2793e18ac01fede74d60944",
+      "reconciliation_fingerprint": "sha256:e8106d33583d588d1781f60765d4115bc01c068b0cf7da7fa83490725a428649",
+      "updated_at": "2026-12-22T14:16:14Z"
+    }
+  ]
+}

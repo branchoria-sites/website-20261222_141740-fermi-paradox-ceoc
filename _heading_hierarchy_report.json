@@ -1,0 +1,345 @@
+{
+  "site_id": "freecode-20261222-s3-fermi-paradox",
+  "status": "measured",
+  "pages_read": 4,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "The_Fermi_Paradox_competing_explan_c8c6c8.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Why Is the Galaxy Quiet? Testing the Fermi Paradox",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 838,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 3803,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 3948,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The silence is a constraint, not a single theory",
+            "position": 4928,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Drake’s equation is a machine for hiding uncertainty",
+            "position": 11569,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Exoplanets made planets common—and life the unknown",
+            "position": 15489,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Great Filter: dead past or short future",
+            "position": 19456,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Searches constrain only the signatures they can see",
+            "position": 24924,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Megastructures and waste heat: big engineering leaves a thermodynamic shadow",
+            "position": 27565,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Colonisation timescales make the Hart-Tipler argument sharp",
+            "position": 30687,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Hidden, quiet or post-biological: Zoo, panspermia, aestivation and simulation",
+            "position": 34750,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Social science and the human assumptions in “they should be here”",
+            "position": 38765,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What would change the verdict?",
+            "position": 40877,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 44926,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Which Step Keeps Civilisations From Reaching the Stars?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 906,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1051,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2074,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where should the filter be placed: before us or after us?",
+            "position": 5948,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the filter could sit: from chemistry to coordination",
+            "position": 18220,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Rare life versus short civilisations: which claim fits the evidence?",
+            "position": 26182,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What observations would actually narrow the odds",
+            "position": 36151,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why the filter remains a model, not a measurement",
+            "position": 43462,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 51422,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 10,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_Fermi_Paradox_competing_explan_c8c6c8_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "The Fermi Paradox competing explanations and obser: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in The Fermi Paradox competing explanations and obser",
+            "position": 72,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What Do Decades of SETI Null Results Actually Rule Out?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 899,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1044,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2062,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "A null result is a bound, not an absence",
+            "position": 5839,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Completeness is a product of survey choices",
+            "position": 14550,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What radio, optical and technosignature nulls constrain",
+            "position": 27334,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What a confirmed signal would change",
+            "position": 34810,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the bounds leave the silence",
+            "position": 38945,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 46183,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Vintage Hendrix Concert Poster, 1980-90s authorised, out of print",
+            "position": 51959,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Out of the Blue Position of the Month Kama Sutra Scratch Off Poster 42x61cm",
+            "position": 57396,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "What if it all works out Poster A4/A1 – High Quality Wall Art Print",
+            "position": 62813,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Get Out Horror Movie Poster | Official Wall Art A4 or A3 Size",
+            "position": 68196,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 72374,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

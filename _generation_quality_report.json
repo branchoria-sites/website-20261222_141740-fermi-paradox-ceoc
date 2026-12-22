@@ -1,0 +1,918 @@
+{
+  "generated_at_utc": "2026-12-22T14:16:33.933078Z",
+  "report_schema_version": 1,
+  "commerce_render_census": {
+    "schema_version": 1,
+    "monetization_available": true,
+    "lanes_configured": {
+      "amazon_further_reading": true,
+      "ebay_marketplace_block": true,
+      "ebay_image_cards": true,
+      "temu_budget_block": false,
+      "etsy_custom_block": false
+    },
+    "any_lane_configured": true,
+    "totals": {
+      "amazon_book_cards": 0,
+      "ebay_listing_cards": 4,
+      "affiliate_search_blocks": 0,
+      "cta_suppressed_blocks": 1
+    },
+    "total_rendered_commerce_units": 4,
+    "total_pages": 3,
+    "status": "ok",
+    "cta_gate": null,
+    "cta_gate_enabled": true,
+    "cta_suppression_reason_counts": {
+      "cta_not_page_intent": 1
+    }
+  },
+  "conclusion_quality": {
+    "schema_version": 3,
+    "records_received": 3,
+    "input_schema_versions": [],
+    "pages_measured": 3,
+    "pages_missing_metric": 0,
+    "pages_null_metric": 0,
+    "pages_typed_unmeasured": 0,
+    "pages_unextracted": 0,
+    "pages_invalid_metric": 0,
+    "pages_not_a_record": 0,
+    "pages_repeating_introduction": 0,
+    "pages_with_uncertainty_marked": 0,
+    "flags_counted_over": "pages_measured",
+    "pages_uncertainty_unmeasured": 0,
+    "pages_repetition_unmeasured": 0,
+    "median_intro_conclusion_jaccard": 0.044,
+    "repetition_bound": 0.3,
+    "authority": "none \u2014 measurement only; never review/merge/provider authority"
+  },
+  "evidence_table_opportunities": {
+    "schema_version": 1,
+    "records_received": 3,
+    "pages_measured": 3,
+    "pages_not_a_record": 0,
+    "counters_unreadable": 0,
+    "pages_with_candidates": 0,
+    "total_candidate_regions": 0,
+    "top_pages": [],
+    "top_pages_total": 0,
+    "top_pages_truncated": 0,
+    "authority": "none \u2014 measurement only; never review/merge/provider authority"
+  },
+  "source_conflict_handling": {
+    "schema_version": 1,
+    "records_received": 3,
+    "pages_measured": 3,
+    "pages_not_a_record": 0,
+    "counters_unreadable": 0,
+    "pages_with_conflict_signals": 1,
+    "pages_with_unattributed_signals": 1,
+    "total_conflict_signal_sentences": 4,
+    "total_uncertainty_marked_sentences": 0,
+    "total_uncertainty_hedges_outside_conflict_sentences": 3,
+    "total_unattributed_conflict_sentences": 2,
+    "total_attributed_conflict_sentences": 2,
+    "total_sentences_below_floor": 12,
+    "total_conflict_signals_below_floor": 0,
+    "total_markup_spans_removed": 1697,
+    "total_markup_chars_removed": 93435,
+    "total_surface_chars_removed": 137614,
+    "total_reference_block_sentences_removed": 71,
+    "total_reference_block_source_labels_removed": 0,
+    "total_source_labels_outside_conflict_sentences": 2,
+    "worst_pages": [
+      {
+        "basename": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "permalink": "/the-fermi-paradox-competing-explanations/",
+        "unattributed": 2,
+        "signals": 4
+      }
+    ],
+    "worst_pages_total": 1,
+    "worst_pages_truncated": 0,
+    "authority": "none \u2014 measurement only; never review/merge/provider authority"
+  },
+  "monetisation_density": {
+    "schema_version": 1,
+    "status": "measured_ok",
+    "measured_pages": 3,
+    "total_commercial_units": 4,
+    "unit_definition": "marked_elements",
+    "site_median_density_per_1k": 0.0,
+    "site_relative_prong_status": "unavailable",
+    "site_relative_prong_applied": false,
+    "site_relative_prong_unavailable": true,
+    "site_relative_prong_unavailable_reason": "site_median_zero",
+    "thresholds": {
+      "informational_absolute_floor_per_1k": 8.0,
+      "informational_site_multiple": 4.0,
+      "buyer_backstop_ceiling_per_1k": 24.0,
+      "buyer_site_multiple": 10.0,
+      "min_body_words": 1200,
+      "short_page_units": 2,
+      "evidence": "fleet corpus census 2026-09-17: healthy medians 1.17-1.92 units/1k words, densest healthy page 2.79, unitful pages all >= ~2800 words, pages < 1200 words render zero units; calibrated under the family-summing numerator (one eBay card counted as two marker units) and the markup-token word_count denominator, not recalibrated for marked elements over visible words"
+    },
+    "role_counts": {
+      "informational": 3
+    },
+    "verdict_counts": {
+      "ok": 3
+    },
+    "trust_surface_clause_unavailable": false,
+    "thin_page_clause_not_evaluated": 0,
+    "malformed_numeric_pages": 0,
+    "measurement_counts": {
+      "measured_clear": 3,
+      "unmeasured": 0
+    },
+    "flagged_reasons": {},
+    "flagged_pages": [],
+    "flagged_total": 0,
+    "authority": "none \u2014 measurement and verdict only; never review/merge/provider authority"
+  },
+  "settings": {
+    "enable_page_quality_telemetry": true,
+    "enable_format_sensitive_cleanup": false,
+    "enable_content_list_enhancements": true,
+    "content_list_enhancement_max_blocks": 6,
+    "enable_content_callout_enhancements": true,
+    "content_callout_enhancement_max_blocks": 3,
+    "enable_content_takeaway_enhancement": true,
+    "enable_mojibake_repair": true,
+    "internal_link_scope": "root_branch",
+    "internal_link_max_per_page": 8,
+    "internal_link_max_per_paragraph": 2,
+    "enable_inline_related_reports_panel": true,
+    "related_reports_panel_max_items": 5,
+    "hide_flagged_pages_from_nav": true,
+    "nav_hide_prompt_leak_threshold": 1,
+    "nav_hide_mojibake_threshold": 1,
+    "nav_hide_structured_output_threshold": 1,
+    "quality_report_max_issue_samples": 5
+  },
+  "gates": {
+    "PHX_STAGE3_BUYER_GUIDE_CRITERIA_GATE": {
+      "raw": "",
+      "set": false,
+      "active": true,
+      "rule": "env_flag_truthy_set",
+      "decision_bound": "import_time"
+    },
+    "PHX_STAGE3_CITATION_RELEVANCE_GATE": {
+      "raw": "",
+      "set": false,
+      "active": true,
+      "rule": "disable_trio",
+      "decision_bound": "call_time"
+    },
+    "PHX_STAGE3_CLAIM_COVERAGE_GATE": {
+      "raw": "",
+      "set": false,
+      "active": true,
+      "rule": "disable_trio",
+      "decision_bound": "call_time"
+    },
+    "PHX_STAGE3_DATE_CLAIM_GATE": {
+      "raw": "",
+      "set": false,
+      "active": false,
+      "rule": "disable_trio_default_off",
+      "decision_bound": "call_time"
+    },
+    "PHX_STAGE3_ENDNOTE_DATE_CONFLICT_GATE": {
+      "raw": "",
+      "set": false,
+      "active": false,
+      "rule": "disable_trio_default_off",
+      "decision_bound": "call_time"
+    },
+    "PHX_STAGE3_ENTITY_CONSISTENCY_GATE": {
+      "raw": "",
+      "set": false,
+      "active": true,
+      "rule": "disable_trio",
+      "decision_bound": "call_time"
+    },
+    "PHX_STAGE3_UNIT_CONVERSION_GATE": {
+      "raw": "",
+      "set": false,
+      "active": false,
+      "rule": "disable_trio_default_off",
+      "decision_bound": "call_time"
+    }
+  },
+  "summary": {
+    "total_pages": 3,
+    "pages_needing_review": 0,
+    "total_entity_encoded_liquid_hits": 0,
+    "pages_hidden_from_navigation": 0,
+    "average_word_count": 3015,
+    "median_readability_grade": 56.081065735803875,
+    "pages_with_endnotes_heading": 3,
+    "pages_with_structured_content_panels": 0,
+    "total_content_enhancement_panels": 0,
+    "total_content_callout_panels": 0,
+    "pages_with_takeaway_panels": 0,
+    "pages_with_three_infographics": 3,
+    "pages_with_overview_images": 3,
+    "pages_with_amazon_book_cards": 0,
+    "total_amazon_book_cards": 0,
+    "untracked_book_cards_suppressed": 0,
+    "pages_with_ebay_listing_cards": 1,
+    "total_ebay_listing_cards": 4,
+    "pages_with_affiliate_search_blocks": 0,
+    "total_affiliate_search_blocks": 0,
+    "average_inline_internal_links_per_page": 2.0,
+    "total_inline_internal_links": 6,
+    "total_internal_link_opportunities": 3,
+    "total_internal_link_unselected_matches": 0,
+    "total_internal_link_duplicate_target_matches": 0,
+    "internal_link_opportunity_utilization": 2.0,
+    "pages_with_internal_link_opportunities": 3,
+    "pages_with_internal_link_opportunities_but_no_inline_links": 0,
+    "average_internal_linked_targets_per_page": 1.0,
+    "pages_hitting_internal_link_page_cap": 0,
+    "pages_hitting_internal_link_paragraph_cap": 0,
+    "pages_with_related_reports_panel": 3,
+    "total_related_report_entries": 9,
+    "total_prompt_leak_hits": 0,
+    "total_mojibake_hits": 0,
+    "total_structured_output_hits": 0,
+    "total_broken_citation_artifact_hits": 0,
+    "total_inline_citation_domain_fallbacks": 0,
+    "total_unresolved_plain_citation_hits": 0,
+    "total_placeholder_citation_hits": 0,
+    "total_malformed_heading_artifact_hits": 0,
+    "total_suspicious_markdown_link_boundary_hits": 0,
+    "total_embed_integrity_hits": 0,
+    "total_doi_destination_whitespace_split_hits": 0,
+    "total_doi_destination_glued_suffix_hits": 0,
+    "total_doi_destination_malformed_token_hits": 0,
+    "total_doi_destinations_skipped": 0,
+    "pages_with_doi_destination_defects": 0,
+    "doi_destinations_checked": 14,
+    "total_selected_youtube_videos": 0,
+    "total_youtube_fallbacks": 0,
+    "pages_with_youtube_fallbacks": 0,
+    "total_duplicate_parent_content_hits": 0
+  },
+  "pages": [
+    {
+      "basename": "The_Fermi_Paradox_competing_explan_c8c6c8",
+      "title": "Why Is the Galaxy Quiet? Testing the Fermi Paradox",
+      "permalink": "/the-fermi-paradox-competing-explanations/",
+      "word_count": 3539,
+      "word_count_source": "joined_page_body_lines_visible_text",
+      "word_count_input_sha256": "680039e6b4bb399abd5d16c430da52147632999f55bed8865c59a85ddd6d4b9e",
+      "char_count": 45545,
+      "readability_grade": 35.48651971866366,
+      "line_count": 90,
+      "heading_count": 12,
+      "h2_count": 12,
+      "h3_count": 0,
+      "endnote_heading_count": 1,
+      "footnote_definition_count": 0,
+      "numbered_endnote_count": 12,
+      "url_count": 112,
+      "youtube_embed_count": 0,
+      "content_enhancement_panel_count": 0,
+      "content_callout_panel_count": 0,
+      "takeaway_panel_count": 0,
+      "infographic_count": 3,
+      "overview_image_count": 1,
+      "amazon_book_card_count": 0,
+      "untracked_book_cards_suppressed": 0,
+      "ebay_listing_card_count": 0,
+      "affiliate_search_block_count": 0,
+      "conclusion_sentence_count": 85,
+      "conclusion_repeats_introduction": false,
+      "conclusion_repeats_earlier_prose": false,
+      "conclusion_intro_jaccard": 0.044,
+      "conclusion_lexical_yield": 136,
+      "conclusion_synthesis_marked": false,
+      "conclusion_uncertainty_marked": false,
+      "conclusion_certainty_marked": false,
+      "conclusion_novel_token_ratio": 0.602,
+      "conclusion_ungrounded": true,
+      "conclusion_unsupported_certainty": false,
+      "evidence_table_candidate_regions": 0,
+      "source_conflict_status": "conflict_unattributed",
+      "source_conflict_signal_count": 4,
+      "source_conflict_unattributed_count": 2,
+      "source_conflict_sentences_below_floor": 6,
+      "source_conflict_conflict_signals_below_floor": 0,
+      "source_labels_outside_conflict_sentences": 1,
+      "markup_spans_removed": 400,
+      "markup_chars_removed": 18804,
+      "source_conflict_uncertainty_marked_count": 0,
+      "source_conflict_uncertainty_hedges_outside_count": 2,
+      "surface_chars_removed": 26940,
+      "reference_block_sentences_removed": 25,
+      "reference_block_source_labels_removed": 0,
+      "doi_destinations_checked": 0,
+      "doi_destination_whitespace_split_hit_count": 0,
+      "doi_destination_glued_suffix_hit_count": 0,
+      "doi_destination_malformed_token_hit_count": 0,
+      "skipped_destination_count": 0,
+      "doi_destination_samples": [],
+      "doi_destination_samples_omitted": 0,
+      "commercial_unit_role": "informational",
+      "commercial_landing_marker": false,
+      "commercial_unit_count": 0,
+      "commercial_unit_density_per_1k": 0.0,
+      "commercial_word_count": 3539,
+      "measurement": "measured_clear",
+      "measurement_reason": "",
+      "density_word_count_basis": {
+        "field": "commercial_word_count",
+        "source": "count_visible_words",
+        "raw_word_count": 3539
+      },
+      "density_unit_count_basis": {
+        "field": "commercial_unit_count",
+        "source": "count_commercial_units",
+        "definition": "marked_elements"
+      },
+      "selected_youtube_video_count": 0,
+      "selected_youtube_video_ids": [],
+      "selected_youtube_videos": [],
+      "youtube_fallback_count": 0,
+      "has_related_reports_panel": true,
+      "internal_link_candidate_pool_size": 24,
+      "internal_link_eligible_match_count": 1,
+      "inline_internal_link_count": 2,
+      "internal_link_unselected_match_count": 0,
+      "internal_link_duplicate_target_match_count": 0,
+      "internal_linked_target_count": 1,
+      "selected_internal_link_texts": [
+        "Great Filter"
+      ],
+      "selected_internal_link_targets": [
+        "/which-step-keeps-civilisations/"
+      ],
+      "related_report_count": 3,
+      "internal_link_hit_page_cap": false,
+      "internal_link_hit_paragraph_cap": false,
+      "prompt_leak_hit_count": 0,
+      "mojibake_hit_count": 0,
+      "structured_output_hit_count": 0,
+      "broken_citation_artifact_hit_count": 0,
+      "inline_citation_domain_fallback_count": 0,
+      "unresolved_plain_citation_hit_count": 0,
+      "placeholder_citation_hit_count": 0,
+      "malformed_heading_artifact_hit_count": 0,
+      "suspicious_markdown_link_boundary_hit_count": 0,
+      "embed_integrity_hit_count": 0,
+      "entity_encoded_liquid_hit_count": 0,
+      "entity_encoded_liquid_samples": [],
+      "needs_review": false,
+      "hide_from_navigation": false,
+      "issue_samples": [],
+      "gate_evaluation": [
+        {
+          "gate": "cta_relevance",
+          "evaluated_count": 0,
+          "withheld_count": 0,
+          "defect_count": 0,
+          "defects": []
+        }
+      ],
+      "cta_gate_evaluated_block_count": 0,
+      "cta_suppressed_block_count": 0,
+      "cta_suppression_reason_counts": {},
+      "cta_suppressed_block_kind_counts": {},
+      "cta_suppressed_block_samples": [],
+      "citation_balance_schema_version": 1,
+      "citation_balance_mode": "observation_only",
+      "citation_balance_measured_at": "post_prune",
+      "citation_balance_body_form": "anchor-form",
+      "citation_balance_metrics": {
+        "inline_reference_count": 33,
+        "endnote_entry_count": 12,
+        "uncited_endnote_count": 0,
+        "uncited_endnote_ids": [],
+        "body_word_count": 2332,
+        "citations_per_100_body_words": 1.415,
+        "max_consecutive_cited_sentences": 2,
+        "reference_block_boundary": "## Endnotes\n"
+      },
+      "citation_balance_flags": [],
+      "citation_balance_claim_citation_coverage": {
+        "sentences_total": 76,
+        "sentences_cited": 23,
+        "uncited_sentence_count": 53,
+        "uncited_examples": [
+          "<!-- phoenix-provider: api model=deepseek-v4.1-flash:free mode=thinking+web_search requested_mode=thinking+web_search re",
+          "For the wider context, see [Which Step Keeps Civilisations From Reaching the Stars]({{ 'which-step-keeps-civilisations/'",
+          "The Fermi Paradox is not a logical contradiction but an argument from apparent silence: given the Galaxy\u2019s age and size,"
+        ]
+      },
+      "citation_balance_grants_authority": false,
+      "content_distinctiveness": {
+        "tokens": 3686,
+        "type_token_ratio": 0.2642,
+        "prose_sentences": 154,
+        "distinct_prose_sentences": 134,
+        "worst_repeated_sentence": "2    wikipedia   fermi paradox      accessed 21 december 2026  source details in endnotes",
+        "worst_repeat_count": 11,
+        "repeated_span_token_share": 0.0358,
+        "judged": true,
+        "filler_suspect": false
+      },
+      "content_distinctiveness_armed": false,
+      "content_distinctiveness_state": "not_armed"
+    },
+    {
+      "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+      "title": "Which Step Keeps Civilisations From Reaching the Stars?",
+      "permalink": "/which-step-keeps-civilisations/",
+      "word_count": 2842,
+      "word_count_source": "joined_page_body_lines_visible_text",
+      "word_count_input_sha256": "1d9235fc19b0bcc5d2238a61fdc080f036c781981478dadae53e2e8d9bd94809",
+      "char_count": 50736,
+      "readability_grade": 56.081065735803875,
+      "line_count": 69,
+      "heading_count": 7,
+      "h2_count": 7,
+      "h3_count": 0,
+      "endnote_heading_count": 1,
+      "footnote_definition_count": 0,
+      "numbered_endnote_count": 11,
+      "url_count": 159,
+      "youtube_embed_count": 0,
+      "content_enhancement_panel_count": 0,
+      "content_callout_panel_count": 0,
+      "takeaway_panel_count": 0,
+      "infographic_count": 3,
+      "overview_image_count": 1,
+      "amazon_book_card_count": 0,
+      "untracked_book_cards_suppressed": 0,
+      "ebay_listing_card_count": 0,
+      "affiliate_search_block_count": 0,
+      "conclusion_sentence_count": 53,
+      "conclusion_repeats_introduction": false,
+      "conclusion_repeats_earlier_prose": false,
+      "conclusion_intro_jaccard": 0.03,
+      "conclusion_lexical_yield": 132,
+      "conclusion_synthesis_marked": false,
+      "conclusion_uncertainty_marked": false,
+      "conclusion_certainty_marked": false,
+      "conclusion_novel_token_ratio": 0.583,
+      "conclusion_ungrounded": true,
+      "conclusion_unsupported_certainty": false,
+      "evidence_table_candidate_regions": 0,
+      "source_conflict_status": "no_conflict_signals",
+      "source_conflict_signal_count": 0,
+      "source_conflict_unattributed_count": 0,
+      "source_conflict_sentences_below_floor": 4,
+      "source_conflict_conflict_signals_below_floor": 0,
+      "source_labels_outside_conflict_sentences": 0,
+      "markup_spans_removed": 560,
+      "markup_chars_removed": 27451,
+      "source_conflict_uncertainty_marked_count": 0,
+      "source_conflict_uncertainty_hedges_outside_count": 1,
+      "surface_chars_removed": 39502,
+      "reference_block_sentences_removed": 22,
+      "reference_block_source_labels_removed": 0,
+      "doi_destinations_checked": 6,
+      "doi_destination_whitespace_split_hit_count": 0,
+      "doi_destination_glued_suffix_hit_count": 0,
+      "doi_destination_malformed_token_hit_count": 0,
+      "skipped_destination_count": 0,
+      "doi_destination_samples": [],
+      "doi_destination_samples_omitted": 0,
+      "commercial_unit_role": "informational",
+      "commercial_landing_marker": false,
+      "commercial_unit_count": 0,
+      "commercial_unit_density_per_1k": 0.0,
+      "commercial_word_count": 2842,
+      "measurement": "measured_clear",
+      "measurement_reason": "",
+      "density_word_count_basis": {
+        "field": "commercial_word_count",
+        "source": "count_visible_words",
+        "raw_word_count": 2842
+      },
+      "density_unit_count_basis": {
+        "field": "commercial_unit_count",
+        "source": "count_commercial_units",
+        "definition": "marked_elements"
+      },
+      "selected_youtube_video_count": 0,
+      "selected_youtube_video_ids": [],
+      "selected_youtube_videos": [],
+      "youtube_fallback_count": 0,
+      "has_related_reports_panel": true,
+      "internal_link_candidate_pool_size": 27,
+      "internal_link_eligible_match_count": 1,
+      "inline_internal_link_count": 2,
+      "internal_link_unselected_match_count": 0,
+      "internal_link_duplicate_target_match_count": 0,
+      "internal_linked_target_count": 1,
+      "selected_internal_link_texts": [
+        "the Fermi Paradox"
+      ],
+      "selected_internal_link_targets": [
+        "/the-fermi-paradox-competing-explanations/"
+      ],
+      "related_report_count": 3,
+      "internal_link_hit_page_cap": false,
+      "internal_link_hit_paragraph_cap": false,
+      "prompt_leak_hit_count": 0,
+      "mojibake_hit_count": 0,
+      "structured_output_hit_count": 0,
+      "broken_citation_artifact_hit_count": 0,
+      "inline_citation_domain_fallback_count": 0,
+      "unresolved_plain_citation_hit_count": 0,
+      "placeholder_citation_hit_count": 0,
+      "malformed_heading_artifact_hit_count": 0,
+      "suspicious_markdown_link_boundary_hit_count": 0,
+      "embed_integrity_hit_count": 0,
+      "entity_encoded_liquid_hit_count": 0,
+      "entity_encoded_liquid_samples": [],
+      "needs_review": false,
+      "hide_from_navigation": false,
+      "issue_samples": [],
+      "gate_evaluation": [
+        {
+          "gate": "commercial_rank_neutrality",
+          "evaluated_count": 1,
+          "withheld_count": 0,
+          "defect_count": 0,
+          "defects": []
+        },
+        {
+          "gate": "cta_relevance",
+          "evaluated_count": 1,
+          "withheld_count": 1,
+          "defect_count": 1,
+          "defects": [
+            {
+              "index": 0,
+              "kind": "ebay_marketplace",
+              "reason_code": "cta_not_page_intent"
+            }
+          ]
+        }
+      ],
+      "cta_gate_evaluated_block_count": 1,
+      "cta_suppressed_block_count": 1,
+      "cta_suppression_reason_counts": {
+        "cta_not_page_intent": 1
+      },
+      "cta_suppressed_block_kind_counts": {
+        "ebay_marketplace": 1
+      },
+      "cta_suppressed_block_samples": [
+        {
+          "index": 0,
+          "kind": "ebay_marketplace",
+          "reason_code": "cta_not_page_intent"
+        }
+      ],
+      "citation_balance_schema_version": 1,
+      "citation_balance_mode": "observation_only",
+      "citation_balance_measured_at": "post_prune",
+      "citation_balance_body_form": "anchor-form",
+      "citation_balance_metrics": {
+        "inline_reference_count": 49,
+        "endnote_entry_count": 11,
+        "uncited_endnote_count": 0,
+        "uncited_endnote_ids": [],
+        "body_word_count": 1226,
+        "citations_per_100_body_words": 3.997,
+        "max_consecutive_cited_sentences": 2,
+        "reference_block_boundary": "## Endnotes\n"
+      },
+      "citation_balance_flags": [
+        {
+          "type": "overcited_density",
+          "detail": "3.997 inline citations per 100 body words exceeds the 3.0 balance ceiling",
+          "density_per_100_words": 3.997
+        }
+      ],
+      "citation_balance_claim_citation_coverage": {
+        "sentences_total": 55,
+        "sentences_cited": 19,
+        "uncited_sentence_count": 36,
+        "uncited_examples": [
+          "<!-- phoenix-provider: api model=deepseek-v4.1-flash:free mode=thinking+web_search requested_mode=thinking+web_search re",
+          "For the wider context, see [What Do Decades of SETI Null Results Actually Rule Out]({{ 'what-do-decades-of-seti-null-res",
+          "The Great Filter is best understood as a bottleneck inferred from cosmic silence, not a measured event."
+        ]
+      },
+      "citation_balance_grants_authority": false,
+      "content_distinctiveness": {
+        "tokens": 3143,
+        "type_token_ratio": 0.1833,
+        "prose_sentences": 123,
+        "distinct_prose_sentences": 85,
+        "worst_repeated_sentence": "2    earthsky   what is the great filter  and can we survive it      accessed 21 december 2026  source details in endnotes",
+        "worst_repeat_count": 8,
+        "repeated_span_token_share": 0.0509,
+        "judged": true,
+        "filler_suspect": false
+      },
+      "content_distinctiveness_armed": false,
+      "content_distinctiveness_state": "not_armed"
+    },
+    {
+      "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+      "title": "What Do Decades of SETI Null Results Actually Rule Out?",
+      "permalink": "/what-do-decades-of-seti-null-results/",
+      "word_count": 2665,
+      "word_count_source": "joined_page_body_lines_visible_text",
+      "word_count_input_sha256": "676c1154552a8e70eccace27eb727b909aecfa71428c8300286b0bdd30b2a626",
+      "char_count": 83973,
+      "readability_grade": 81.15843048351158,
+      "line_count": 69,
+      "heading_count": 7,
+      "h2_count": 7,
+      "h3_count": 0,
+      "endnote_heading_count": 1,
+      "footnote_definition_count": 0,
+      "numbered_endnote_count": 12,
+      "url_count": 183,
+      "youtube_embed_count": 0,
+      "content_enhancement_panel_count": 0,
+      "content_callout_panel_count": 0,
+      "takeaway_panel_count": 0,
+      "infographic_count": 3,
+      "overview_image_count": 1,
+      "amazon_book_card_count": 0,
+      "untracked_book_cards_suppressed": 0,
+      "ebay_listing_card_count": 4,
+      "affiliate_search_block_count": 0,
+      "conclusion_sentence_count": 49,
+      "conclusion_repeats_introduction": false,
+      "conclusion_repeats_earlier_prose": false,
+      "conclusion_intro_jaccard": 0.067,
+      "conclusion_lexical_yield": 105,
+      "conclusion_synthesis_marked": false,
+      "conclusion_uncertainty_marked": false,
+      "conclusion_certainty_marked": false,
+      "conclusion_novel_token_ratio": 0.532,
+      "conclusion_ungrounded": true,
+      "conclusion_unsupported_certainty": false,
+      "evidence_table_candidate_regions": 0,
+      "source_conflict_status": "no_conflict_signals",
+      "source_conflict_signal_count": 0,
+      "source_conflict_unattributed_count": 0,
+      "source_conflict_sentences_below_floor": 2,
+      "source_conflict_conflict_signals_below_floor": 0,
+      "source_labels_outside_conflict_sentences": 1,
+      "markup_spans_removed": 737,
+      "markup_chars_removed": 47180,
+      "source_conflict_uncertainty_marked_count": 0,
+      "source_conflict_uncertainty_hedges_outside_count": 0,
+      "surface_chars_removed": 71172,
+      "reference_block_sentences_removed": 24,
+      "reference_block_source_labels_removed": 0,
+      "doi_destinations_checked": 8,
+      "doi_destination_whitespace_split_hit_count": 0,
+      "doi_destination_glued_suffix_hit_count": 0,
+      "doi_destination_malformed_token_hit_count": 0,
+      "skipped_destination_count": 0,
+      "doi_destination_samples": [],
+      "doi_destination_samples_omitted": 0,
+      "commercial_unit_role": "informational",
+      "commercial_landing_marker": false,
+      "commercial_unit_count": 4,
+      "commercial_unit_density_per_1k": 1.501,
+      "commercial_word_count": 2665,
+      "measurement": "measured_clear",
+      "measurement_reason": "",
+      "density_word_count_basis": {
+        "field": "commercial_word_count",
+        "source": "count_visible_words",
+        "raw_word_count": 2665
+      },
+      "density_unit_count_basis": {
+        "field": "commercial_unit_count",
+        "source": "count_commercial_units",
+        "definition": "marked_elements"
+      },
+      "selected_youtube_video_count": 0,
+      "selected_youtube_video_ids": [],
+      "selected_youtube_videos": [],
+      "youtube_fallback_count": 0,
+      "has_related_reports_panel": true,
+      "internal_link_candidate_pool_size": 27,
+      "internal_link_eligible_match_count": 1,
+      "inline_internal_link_count": 2,
+      "internal_link_unselected_match_count": 0,
+      "internal_link_duplicate_target_match_count": 0,
+      "internal_linked_target_count": 1,
+      "selected_internal_link_texts": [
+        "Great Filter"
+      ],
+      "selected_internal_link_targets": [
+        "/which-step-keeps-civilisations/"
+      ],
+      "related_report_count": 3,
+      "internal_link_hit_page_cap": false,
+      "internal_link_hit_paragraph_cap": false,
+      "prompt_leak_hit_count": 0,
+      "mojibake_hit_count": 0,
+      "structured_output_hit_count": 0,
+      "broken_citation_artifact_hit_count": 0,
+      "inline_citation_domain_fallback_count": 0,
+      "unresolved_plain_citation_hit_count": 0,
+      "placeholder_citation_hit_count": 0,
+      "malformed_heading_artifact_hit_count": 0,
+      "suspicious_markdown_link_boundary_hit_count": 0,
+      "embed_integrity_hit_count": 0,
+      "entity_encoded_liquid_hit_count": 0,
+      "entity_encoded_liquid_samples": [],
+      "needs_review": false,
+      "hide_from_navigation": false,
+      "issue_samples": [],
+      "gate_evaluation": [
+        {
+          "gate": "commercial_rank_neutrality",
+          "evaluated_count": 1,
+          "withheld_count": 0,
+          "defect_count": 0,
+          "defects": []
+        },
+        {
+          "gate": "cta_relevance",
+          "evaluated_count": 1,
+          "withheld_count": 0,
+          "defect_count": 0,
+          "defects": []
+        }
+      ],
+      "cta_gate_evaluated_block_count": 1,
+      "cta_suppressed_block_count": 0,
+      "cta_suppression_reason_counts": {},
+      "cta_suppressed_block_kind_counts": {},
+      "cta_suppressed_block_samples": [],
+      "citation_balance_schema_version": 1,
+      "citation_balance_mode": "observation_only",
+      "citation_balance_measured_at": "post_prune",
+      "citation_balance_body_form": "anchor-form",
+      "citation_balance_metrics": {
+        "inline_reference_count": 46,
+        "endnote_entry_count": 12,
+        "uncited_endnote_count": 0,
+        "uncited_endnote_ids": [],
+        "body_word_count": 1244,
+        "citations_per_100_body_words": 3.698,
+        "max_consecutive_cited_sentences": 3,
+        "reference_block_boundary": "## Endnotes\n"
+      },
+      "citation_balance_flags": [
+        {
+          "type": "overcited_density",
+          "detail": "3.698 inline citations per 100 body words exceeds the 3.0 balance ceiling",
+          "density_per_100_words": 3.698
+        },
+        {
+          "type": "citation_run",
+          "detail": "3 consecutive body sentences each carry an inline citation",
+          "run_length": 3
+        }
+      ],
+      "citation_balance_claim_citation_coverage": {
+        "sentences_total": 51,
+        "sentences_cited": 26,
+        "uncited_sentence_count": 25,
+        "uncited_examples": [
+          "<!-- phoenix-provider: api model=deepseek-v4.1-flash:free mode=thinking+web_search requested_mode=thinking+web_search re",
+          "For the wider context, see [Which Step Keeps Civilisations From Reaching the Stars]({{ 'which-step-keeps-civilisations/'",
+          "Decades of SETI\u2014the search for extraterrestrial intelligence\u2014have produced no confirmed signal, but that record is a bou"
+        ]
+      },
+      "citation_balance_grants_authority": false,
+      "content_distinctiveness": {
+        "tokens": 4068,
+        "type_token_ratio": 0.2021,
+        "prose_sentences": 153,
+        "distinct_prose_sentences": 140,
+        "worst_repeated_sentence": "var markets    ebay au   campaign id   5339151051   domain label   ebay com au   label   australia   mkrid   705 53470 19255 0   tool id   10001   url template ",
+        "worst_repeat_count": 1,
+        "repeated_span_token_share": 0.0268,
+        "judged": true,
+        "filler_suspect": false
+      },
+      "content_distinctiveness_armed": false,
+      "content_distinctiveness_state": "not_armed"
+    }
+  ],
+  "permalink_identity": {
+    "checked": 4,
+    "flagged": 2,
+    "samples": [
+      {
+        "permalink": "/which-step-keeps-civilisations/",
+        "display_title": "Great Filter",
+        "reasons": [
+          "no_title_token_overlap"
+        ]
+      },
+      {
+        "permalink": "/the-fermi-paradox-competing-explanations-and-obser/contents/",
+        "display_title": "All Topics",
+        "reasons": [
+          "no_title_token_overlap"
+        ]
+      }
+    ]
+  },
+  "permalink_duplicates": {
+    "checked": 4,
+    "duplicated_permalinks": 0,
+    "samples": []
+  },
+  "brand_coherence": {
+    "schema_version": 2,
+    "generated_at": "2026-12-22T14:16:33",
+    "brand_name": "Fermi Paradox",
+    "brand_tokens_searched": [
+      "fermi",
+      "paradox"
+    ],
+    "page_sources_scanned": 5,
+    "page_sources_unread": 0,
+    "page_sources_unread_paths": [],
+    "full_phrase_match_count": 5,
+    "token_match_count": 0,
+    "verdict": "coherent",
+    "warning": false,
+    "brand_config_error": "",
+    "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...e\">why is the galaxy quiet? testing the fermi paradox</h1> <p class=\"home-structure-intro...\"; pages/The_Fermi_Paradox_competing_explan_c8c6c8.md: \"...ive_url }}\" alt=\"overview image for the fermi paradox competing explanations and obser\" width...\"; pages/The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235.md: \"...n class=\"article-branch-link-short\">the fermi paradox competing explanations and obser</span>...\"; pages/The_Fermi_Paradox_competing_explan_c8c6c8_index.md: \"## explore topics in the fermi paradox competing explanations and obser the f...\"; pages/The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789.md: \"...n class=\"article-branch-link-short\">the fermi paradox competing explanations and obser</span>...\""
+  },
+  "image_selection_relevance": {
+    "schema_version": 1,
+    "mode": "advisory",
+    "gating": false,
+    "advisory": true,
+    "articles_audited": 4,
+    "poor_choices": 4,
+    "unreadable_rows": 0,
+    "findings": [
+      {
+        "path": "The_Fermi_Paradox_competing_explan_c8c6c8.md",
+        "verdict": "no_image_attached",
+        "suspect_seam": "unknown",
+        "evidence": "article carries no image in the manifest"
+      },
+      {
+        "path": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235.md",
+        "verdict": "no_image_attached",
+        "suspect_seam": "unknown",
+        "evidence": "article carries no image in the manifest"
+      },
+      {
+        "path": "The_Fermi_Paradox_competing_explan_c8c6c8_index.md",
+        "verdict": "no_image_attached",
+        "suspect_seam": "unknown",
+        "evidence": "article carries no image in the manifest"
+      },
+      {
+        "path": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789.md",
+        "verdict": "no_image_attached",
+        "suspect_seam": "unknown",
+        "evidence": "article carries no image in the manifest"
+      }
+    ],
+    "grants_authority": false
+  },
+  "card_image_legibility": {
+    "strict": true,
+    "measured": 0,
+    "admitted": 0,
+    "rejected": 0,
+    "module_vetoed": 12,
+    "withheld": 0,
+    "shipped_rejected": 0,
+    "svg_fallback": 3,
+    "reject_rate": 0.0,
+    "reasons": {}
+  },
+  "home_card_cta": {
+    "evaluated": 6,
+    "replaced": 6,
+    "withheld": 0,
+    "reasons": {}
+  },
+  "branding_fallback": {
+    "schema_version": 1,
+    "kind": "stage3_branding_fallback",
+    "advisory": true,
+    "record_count": 1,
+    "records": [
+      {
+        "schema_version": 1,
+        "kind": "stage3_branding_fallback",
+        "reason": "placeholder_replaced_by_site_title",
+        "site_url_host": "",
+        "placeholder_brand": "Branchoria",
+        "resolved_brand": "Fermi Paradox",
+        "grants_authority": false
+      }
+    ]
+  }
+}

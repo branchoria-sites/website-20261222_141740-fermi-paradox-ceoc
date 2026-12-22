@@ -1,0 +1,100 @@
+{
+  "generated_at_utc": "2026-12-22T14:16:33.935527Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 3,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+      "title": "The Fermi Paradox competing explanations and obser: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "The_Fermi_Paradox_competing_explan_c8c6c8",
+      "title": "Why Is the Galaxy Quiet? Testing the Fermi Paradox",
+      "infographic_count": 3,
+      "templates": [
+        "fact_box_sidebar",
+        "timeline_chain",
+        "versus"
+      ],
+      "roles": [
+        "summary",
+        "chronology",
+        "comparison"
+      ],
+      "titles": [
+        "Great Filter Evolutionary Bottlenecks",
+        "Hart Tipler Interstellar Travel Limits",
+        "Technosignature Detection Categories"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+      "title": "Which Step Keeps Civilisations From Reaching the Stars?",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_history",
+        "cards_grid",
+        "orbital_rings"
+      ],
+      "roles": [
+        "chronology",
+        "summary",
+        "other"
+      ],
+      "titles": [
+        "Ladder of Transitions Toward Technological Coordination",
+        "Past versus Future Great Filter Hypotheses",
+        "Technosignature and Biosignature Observational Tests"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+      "title": "What Do Decades of SETI Null Results Actually Rule Out?",
+      "infographic_count": 3,
+      "templates": [
+        "structure_anatomy",
+        "tug_of_war",
+        "process_chevrons"
+      ],
+      "roles": [
+        "taxonomy",
+        "other",
+        "process"
+      ],
+      "titles": [
+        "Factors Defining SETI Completeness",
+        "Radio vs Optical Technosignatures",
+        "Implications of a Confirmed Signal"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "page_count": 3,
+  "total_page_seconds": 38.5018,
+  "average_page_seconds": 12.8339,
+  "phase_totals_seconds": {
+    "media_svg": 28.6564,
+    "monetization": 8.9144,
+    "content_assembly": 0.4172,
+    "quality_write": 0.3204,
+    "internal_links": 0.0921,
+    "content_cleanup_final": 0.0895,
+    "youtube": 0.0101,
+    "content_cleanup_initial": 0.0014,
+    "preparation": 0.0003
+  },
+  "slowest_pages": [
+    {
+      "base_name": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 14.7105,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0293,
+        "content_cleanup_final": 0.0234,
+        "media_svg": 9.4118,
+        "youtube": 0.0031,
+        "content_assembly": 0.1502,
+        "monetization": 4.9954,
+        "quality_write": 0.0968
+      }
+    },
+    {
+      "base_name": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.6071,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0004,
+        "internal_links": 0.0281,
+        "content_cleanup_final": 0.0247,
+        "media_svg": 9.4026,
+        "youtube": 0.0034,
+        "content_assembly": 0.1446,
+        "monetization": 3.8817,
+        "quality_write": 0.1215
+      }
+    },
+    {
+      "base_name": "The_Fermi_Paradox_competing_explan_c8c6c8",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 10.1842,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0347,
+        "content_cleanup_final": 0.0414,
+        "media_svg": 9.842,
+        "youtube": 0.0036,
+        "content_assembly": 0.1224,
+        "monetization": 0.0373,
+        "quality_write": 0.1021
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "The_Fermi_Paradox_competing_explan_c8c6c8",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 10.1842,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0347,
+        "content_cleanup_final": 0.0414,
+        "media_svg": 9.842,
+        "youtube": 0.0036,
+        "content_assembly": 0.1224,
+        "monetization": 0.0373,
+        "quality_write": 0.1021
+      }
+    },
+    {
+      "base_name": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 14.7105,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0293,
+        "content_cleanup_final": 0.0234,
+        "media_svg": 9.4118,
+        "youtube": 0.0031,
+        "content_assembly": 0.1502,
+        "monetization": 4.9954,
+        "quality_write": 0.0968
+      }
+    },
+    {
+      "base_name": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.6071,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0004,
+        "internal_links": 0.0281,
+        "content_cleanup_final": 0.0247,
+        "media_svg": 9.4026,
+        "youtube": 0.0034,
+        "content_assembly": 0.1446,
+        "monetization": 3.8817,
+        "quality_write": 0.1215
+      }
+    }
+  ],
+  "timed_pages": 3,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": true,
+    "mode": "process",
+    "worker_count": 3,
+    "workers_raw": "auto",
+    "max_workers": 3,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 3,
+    "reused_pages": 0,
+    "rebuilt_pages": 3,
+    "error_pages": 0,
+    "page_work_wall_seconds": 25.7535,
+    "rebuilt_pages_per_minute": 6.9893,
+    "queued_rebuild_pages_per_minute": 6.9893,
+    "apparent_page_work_speedup": 1.495,
+    "worker_cpu_clock": "process",
+    "worker_cpu_seconds": 29.5625,
+    "worker_process_cpu_seconds": 29.5625,
+    "worker_thread_cpu_seconds": 29.5625,
+    "worker_cpu_to_wall_ratio": 1.1479,
+    "page_work_parallel_efficiency": 0.4983,
+    "worker_cpu_per_slot": 0.3826,
+    "youtube_cache_prepare": {
+      "entries": 11,
+      "updated": false,
+      "elapsed_seconds": 0.0006
+    },
+    "process_worker_diagnostics": {
+      "completed_pages": 3,
+      "successful_pages": 3,
+      "failed_pages": 0,
+      "worker_summary": {
+        "43056": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 10.1885,
+          "max_worker_seconds": 10.1885,
+          "total_worker_process_cpu_seconds": 10.0781,
+          "total_worker_thread_cpu_seconds": 10.0781,
+          "total_worker_cpu_seconds": 10.0781,
+          "last_base_name": "The_Fermi_Paradox_competing_explan_c8c6c8"
+        },
+        "42888": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 14.7152,
+          "max_worker_seconds": 14.7152,
+          "total_worker_process_cpu_seconds": 9.7344,
+          "total_worker_thread_cpu_seconds": 9.7344,
+          "total_worker_cpu_seconds": 9.7344,
+          "last_base_name": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235"
+        },
+        "34432": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 13.6137,
+          "max_worker_seconds": 13.6137,
+          "total_worker_process_cpu_seconds": 9.75,
+          "total_worker_thread_cpu_seconds": 9.75,
+          "total_worker_cpu_seconds": 9.75,
+          "last_base_name": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789"
+        }
+      },
+      "slowest_worker_pages": [
+        {
+          "base_name": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+          "level": 2,
+          "success": true,
+          "worker_pid": 42888,
+          "worker_duration_seconds": 14.7152,
+          "worker_process_cpu_seconds": 9.7344,
+          "worker_thread_cpu_seconds": 9.7344,
+          "total_seconds": 14.7105,
+          "worker_started_at_utc": "2026-12-22T14:16:01.072021Z",
+          "worker_finished_at_utc": "2026-12-22T14:16:15.782608Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+          "level": 2,
+          "success": true,
+          "worker_pid": 34432,
+          "worker_duration_seconds": 13.6137,
+          "worker_process_cpu_seconds": 9.75,
+          "worker_thread_cpu_seconds": 9.75,
+          "total_seconds": 13.6071,
+          "worker_started_at_utc": "2026-12-22T14:16:05.074332Z",
+          "worker_finished_at_utc": "2026-12-22T14:16:18.681470Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_Fermi_Paradox_competing_explan_c8c6c8",
+          "level": 1,
+          "success": true,
+          "worker_pid": 43056,
+          "worker_duration_seconds": 10.1885,
+          "worker_process_cpu_seconds": 10.0781,
+          "worker_thread_cpu_seconds": 10.0781,
+          "total_seconds": 10.1842,
+          "worker_started_at_utc": "2026-12-22T14:15:57.121909Z",
+          "worker_finished_at_utc": "2026-12-22T14:16:07.306174Z",
+          "result_merge_seconds": 0.0
+        }
+      ],
+      "cpu_clock": "process",
+      "worker_cpu_seconds": 29.5625,
+      "total_worker_cpu_seconds": 29.5625,
+      "worker_process_cpu_seconds": 29.5625,
+      "worker_thread_cpu_seconds": 29.5625,
+      "total_worker_process_cpu_seconds": 29.5625,
+      "total_worker_thread_cpu_seconds": 29.5625
+    }
+  }
+}

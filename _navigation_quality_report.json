@@ -1,0 +1,334 @@
+{
+  "generated_at_utc": "2026-12-22T14:16:33.943666Z",
+  "report_schema_version": 1,
+  "summary": {
+    "total_pages_with_permalink": 4,
+    "visible_pages": 4,
+    "hidden_pages": 0,
+    "hidden_topic_index_pages": 0,
+    "hidden_flagged_pages": 0,
+    "visible_pages_without_inbound_links": 0,
+    "visible_orphan_pages": 0,
+    "visible_pages_with_empty_branch_sections": 0,
+    "visible_pages_with_missing_parent_target": 0,
+    "branch_navigation_coverage_percent": 100.0,
+    "inline_internal_edge_count": 7,
+    "inline_internal_target_page_count": 3,
+    "visible_pages_gaining_inbound_from_inline_links": 0,
+    "visible_pages_without_inline_inbound_links": 1,
+    "visible_pages_with_inline_outbound_links": 4,
+    "visible_pages_without_inline_outbound_links": 0,
+    "average_inline_inbound_links_per_visible_page": 1.75,
+    "unresolved_inline_internal_target_count": 0,
+    "related_report_edge_count": 9,
+    "related_report_cross_root_edge_count": 0,
+    "related_report_target_page_count": 4,
+    "visible_pages_with_related_report_panel": 3,
+    "visible_pages_without_related_report_panel": 1,
+    "related_report_panel_coverage_percent": 75.0,
+    "average_related_report_links_per_visible_page": 2.25,
+    "unresolved_related_report_target_count": 0,
+    "sample_edge_count": 27
+  },
+  "samples": {
+    "visible_without_inbound_links": [],
+    "visible_orphan_pages": [],
+    "visible_empty_branch_sections": [],
+    "visible_missing_parent_target": [],
+    "visible_gaining_inbound_from_inline_links": [],
+    "visible_without_inline_inbound_links": [
+      {
+        "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+        "title": "All Topics",
+        "permalink": "/the-fermi-paradox-competing-explanations-and-obser/contents/"
+      }
+    ],
+    "visible_without_inline_outbound_links": [],
+    "visible_without_related_report_panel": [
+      {
+        "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+        "title": "All Topics",
+        "permalink": "/the-fermi-paradox-competing-explanations-and-obser/contents/"
+      }
+    ],
+    "top_inline_internal_targets": [
+      {
+        "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "title": "Great Filter",
+        "permalink": "/which-step-keeps-civilisations/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "title": "Why Is the Galaxy Quiet? Testing the Fermi Paradox",
+        "permalink": "/the-fermi-paradox-competing-explanations/",
+        "inline_inbound_count": 2
+      },
+      {
+        "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "title": "SETI Limits",
+        "permalink": "/what-do-decades-of-seti-null-results/",
+        "inline_inbound_count": 2
+      }
+    ],
+    "top_related_report_targets": [
+      {
+        "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+        "title": "All Topics",
+        "permalink": "/the-fermi-paradox-competing-explanations-and-obser/contents/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "title": "Why Is the Galaxy Quiet? Testing the Fermi Paradox",
+        "permalink": "/the-fermi-paradox-competing-explanations/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "title": "Great Filter",
+        "permalink": "/which-step-keeps-civilisations/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "title": "SETI Limits",
+        "permalink": "/what-do-decades-of-seti-null-results/",
+        "related_panel_inbound_count": 2
+      }
+    ],
+    "unresolved_inline_internal_targets": [],
+    "unresolved_related_report_targets": [],
+    "edge_samples": [
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "type": "child"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+        "type": "child"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "type": "child"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "type": "parent"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "type": "sibling"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "type": "ancestor"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "type": "parent"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "type": "sibling"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "type": "ancestor"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "type": "parent"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "type": "ancestor"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "type": "inline_internal"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "type": "inline_internal"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "type": "inline_internal"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "type": "inline_internal"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "type": "inline_internal"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "type": "inline_internal"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "type": "inline_internal"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "type": "related_report"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "type": "related_report"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+        "type": "related_report"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "type": "related_report"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "type": "related_report"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+        "type": "related_report"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "type": "related_report"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "type": "related_report"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+        "type": "related_report"
+      }
+    ],
+    "inline_edge_samples": [
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "type": "inline_internal"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "type": "inline_internal"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "type": "inline_internal"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "type": "inline_internal"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "type": "inline_internal"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "type": "inline_internal"
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "type": "inline_internal"
+      }
+    ],
+    "related_report_edge_samples": [
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789",
+        "to": "The_Fermi_Paradox_competing_explan_c8c6c8_index",
+        "type": "related_report",
+        "cross_root": false
+      }
+    ]
+  },
+  "findings": []
+}

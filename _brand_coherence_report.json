@@ -1,0 +1,18 @@
+{
+ "brand_config_error": "",
+ "brand_name": "Fermi Paradox",
+ "brand_tokens_searched": [
+  "fermi",
+  "paradox"
+ ],
+ "full_phrase_match_count": 5,
+ "generated_at": "2026-12-22T14:16:33",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...e\">why is the galaxy quiet? testing the fermi paradox</h1> <p class=\"home-structure-intro...\"; pages/The_Fermi_Paradox_competing_explan_c8c6c8.md: \"...ive_url }}\" alt=\"overview image for the fermi paradox competing explanations and obser\" width...\"; pages/The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235.md: \"...n class=\"article-branch-link-short\">the fermi paradox competing explanations and obser</span>...\"; pages/The_Fermi_Paradox_competing_explan_c8c6c8_index.md: \"## explore topics in the fermi paradox competing explanations and obser the f...\"; pages/The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789.md: \"...n class=\"article-branch-link-short\">the fermi paradox competing explanations and obser</span>...\"",
+ "page_sources_scanned": 5,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 0,
+ "verdict": "coherent",
+ "warning": false
+}

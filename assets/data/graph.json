@@ -1,0 +1,54 @@
+{
+ "nodes": [
+  {
+   "id": "/the-fermi-paradox-competing-explanations/",
+   "label": "Why Is the Galaxy Quiet? Testing the Fermi Paradox",
+   "kind": "page",
+   "words": 2194
+  },
+  {
+   "id": "/which-step-keeps-civilisations/",
+   "label": "Which Step Keeps Civilisations From Reaching the Stars?",
+   "kind": "page",
+   "words": 1169
+  },
+  {
+   "id": "/what-do-decades-of-seti-null-results/",
+   "label": "What Do Decades of SETI Null Results Actually Rule Out?",
+   "kind": "page",
+   "words": 1225
+  }
+ ],
+ "edges": [
+  {
+   "source": "/the-fermi-paradox-competing-explanations/",
+   "target": "/what-do-decades-of-seti-null-results/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-fermi-paradox-competing-explanations/",
+   "target": "/which-step-keeps-civilisations/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/which-step-keeps-civilisations/",
+   "target": "/the-fermi-paradox-competing-explanations/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/which-step-keeps-civilisations/",
+   "target": "/what-do-decades-of-seti-null-results/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-do-decades-of-seti-null-results/",
+   "target": "/the-fermi-paradox-competing-explanations/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-do-decades-of-seti-null-results/",
+   "target": "/which-step-keeps-civilisations/",
+   "kind": "links_to"
+  }
+ ]
+}

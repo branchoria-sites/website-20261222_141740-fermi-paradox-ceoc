@@ -1,0 +1,839 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 3,
+ "source_count": 0,
+ "pages": [
+  {
+   "url": "/the-fermi-paradox-competing-explanations/",
+   "title": "Why Is the Galaxy Quiet? Testing the Fermi Paradox",
+   "description": "The Fermi Paradox is not a logical contradiction but an argument from apparent silence: given the Galaxy’s age and size, and the apparent ordinariness of...",
+   "word_count": 2194,
+   "section_count": 12,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The silence is a constraint, not a single theory"
+    },
+    {
+     "level": 2,
+     "text": "Drake’s equation is a machine for hiding uncertainty"
+    },
+    {
+     "level": 2,
+     "text": "Exoplanets made planets common—and life the unknown"
+    },
+    {
+     "level": 2,
+     "text": "The Great Filter: dead past or short future"
+    },
+    {
+     "level": 2,
+     "text": "Searches constrain only the signatures they can see"
+    },
+    {
+     "level": 2,
+     "text": "Megastructures and waste heat: big engineering leaves a thermodynamic shadow"
+    },
+    {
+     "level": 2,
+     "text": "Colonisation timescales make the Hart-Tipler argument sharp"
+    },
+    {
+     "level": 2,
+     "text": "Hidden, quiet or post-biological: Zoo, panspermia, aestivation and simulation"
+    },
+    {
+     "level": 2,
+     "text": "Social science and the human assumptions in “they should be here”"
+    },
+    {
+     "level": 2,
+     "text": "What would change the verdict?"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 42,
+    "reported_fact": 11,
+    "speculation": 9,
+    "inference": 12,
+    "disputed": 1
+   }
+  },
+  {
+   "url": "/which-step-keeps-civilisations/",
+   "title": "Which Step Keeps Civilisations From Reaching the Stars?",
+   "description": "The Great Filter asks whether cosmic silence reflects rarity at life's origin or a bottleneck that cuts technological civilisations short.",
+   "word_count": 1169,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Where should the filter be placed: before us or after us?"
+    },
+    {
+     "level": 2,
+     "text": "Where the filter could sit: from chemistry to coordination"
+    },
+    {
+     "level": 2,
+     "text": "Rare life versus short civilisations: which claim fits the evidence?"
+    },
+    {
+     "level": 2,
+     "text": "What observations would actually narrow the odds"
+    },
+    {
+     "level": 2,
+     "text": "Why the filter remains a model, not a measurement"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 34,
+    "reported_fact": 10,
+    "disputed": 2,
+    "speculation": 5,
+    "inference": 3
+   }
+  },
+  {
+   "url": "/what-do-decades-of-seti-null-results/",
+   "title": "What Do Decades of SETI Null Results Actually Rule Out?",
+   "description": "Decades of radio and optical SETI have found no confirmed signal, but each null result constrains only particular technologies and search windows.",
+   "word_count": 1225,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "A null result is a bound, not an absence"
+    },
+    {
+     "level": 2,
+     "text": "Completeness is a product of survey choices"
+    },
+    {
+     "level": 2,
+     "text": "What radio, optical and technosignature nulls constrain"
+    },
+    {
+     "level": 2,
+     "text": "What a confirmed signal would change"
+    },
+    {
+     "level": 2,
+     "text": "Where the bounds leave the silence"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 36,
+    "reported_fact": 6,
+    "speculation": 4,
+    "inference": 6
+   }
+  }
+ ],
+ "sources": [],
+ "claims": [
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "Silence is best read as evidence about a joint distribution of biology, behaviour, engineering and search sensitivity, not as a verdict on one factor.",
+   "modality": "inference",
+   "markers": [
+    1,
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The modern debate begins with Enrico Fermi’s question about where everyone is, and was sharpened by Michael Hart and Frank Tipler into a more quantitative argument: if even one civilisation could spread across the Galaxy on a plausible timescale, the Galaxy should show lasting signs of it. That is a conditional claim, not a proof that nobody exists.",
+   "modality": "inference",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The Milky Way is roughly 100,000 light-years across and more than 10 billion years old, while the Solar System is about 4.6 billion years old. A technological species arising millions of years before us would have had time for extremely ambitious engineering, even at slow interstellar speeds.",
+   "modality": "inference",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The real question is therefore not simply “where are they?” but “what combination of rarity, lifetime, behaviour and detectability keeps the expected number below what our instruments can see?” Popular overviews often present the same menu of candidates—Rare Earth, the Great Filter, the Zoo hypothesis, self-destruction, megastructures and so on—but a menu is not a test. The useful work is in asking which candidates make predictions, which observations can rule them out, and which rest on assumptions about aliens that we cannot justify.",
+   "modality": "speculation",
+   "markers": [
+    1,
+    9,
+    10,
+    11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The Drake equation is the familiar compact way to organise the problem: a product of the star-formation rate, the fraction of stars with planets, the number of habitable worlds per system, the fraction on which life arises, the fraction that develops intelligence, the fraction whose technology produces detectable signals, and the average lifetime of those signals. Its value is that it forces each assumption into the open.",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "A 2018 analysis by Anders Sandberg, Eric Drexler and Toby Ord argued that proper uncertainty propagation largely dissolves the apparent contradiction: once very wide uncertainty is represented, a substantial probability of solitude is compatible with the same evidence that inspires confident claims of a crowded Galaxy. That result is model-dependent, but its core warning is robust: a point estimate is not a probability, and a high mean can be driven by rare extreme cases.",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "Planets are common, including small rocky worlds, and habitable-zone orbits are not obviously rare. That weakens any argument that planetary systems like ours are exceptional.",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "Technosignatures such as industrial pollutants or artificial light would be stronger evidence of technology, but they are harder to detect and interpret. The practical result is that exoplanets have widened the search space without settling the biological bottleneck.",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The Rare Earth hypothesis argues that complex life needs an unusually favourable conjunction of conditions—a stable star, a suitable atmosphere, a large moon to stabilise axial tilt, plate tectonics, a magnetic dynamo, and perhaps giant planets to deflect impactors. Some of these requirements are plausible; others are contested, and the discovery of small planets around many kinds of stars weakens the claim that Earth-like settings are cosmically rare.",
+   "modality": "speculation",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The Great Filter is the observation that if the Galaxy is not visibly full of expanding civilisations, at least one step between dead matter and durable technological expansion must be rare. The filter could lie in the past: the origin of life, the evolution of complex cells, sexual reproduction, large brains or tool-making.",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "Nuclear war, climate instability, pandemics, biotechnology and artificial intelligence are often listed as possible early filters, but these are scenarios rather than measured rates; we have one civilisation and no statistical sample of civilisations that failed. The argument is also observationally selected: we are asking why we do not see others while sitting inside the one case we know survived so far.",
+   "modality": "reported_fact",
+   "markers": [
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "Some recent popular arguments treat solitude as the default outcome of selection effects, but those arguments are heuristics about priors, not observations.",
+   "modality": "inference",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "SETI searches have mainly looked for two kinds of signal: narrow-band radio emission, which can stand out against natural broadband radio noise, and brief or pulsed optical signals that could be produced by lasers. Neither approach surveys the whole problem.",
+   "modality": "speculation",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "A broader technosignature programme would include atmospheric pollutants, artificial light, waste heat, orbital structures and other signs of industry, but no such signature has been confirmed. Future searches need to be wider in frequency, longer in duration, more commensal with other astronomy and more systematic about false positives.",
+   "modality": "inference",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The Kardashev scale formalises this intuition by ranking civilisations according to the energy they control. Searches for anomalous infrared excesses and for stars with unusual light curves have therefore been used as indirect technosignature searches.",
+   "modality": "inference",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "A 2017 paper on the “aestivation hypothesis” makes the speculative case that a civilisation might postpone intensive computation until the far future, when the cosmic background is colder, allowing a much larger theoretical computing yield. That is an optimisation argument, not evidence; it assumes a stable, long-lived and extremely patient civilisation.",
+   "modality": "speculation",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "If a civilisation could build self-replicating probes or durable colonies, even a slow expansion wave could spread across much of the Galaxy long before the present day. That is the Hart-Tipler point: the absence of obvious colonisation or artefacts is a real constraint on any early, expansionist and long-lived technological species.",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "Critiques therefore say the conclusion is not “nobody is out there” but “no civilisation with those particular motivations and capabilities has made the Galaxy visibly its own”. Risk-averse societies, civilisations that fragment, groups that avoid self-replication, or cultures that value their home world more than diaspora would all weaken the inference.",
+   "modality": "inference",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "It requires coordination and restraint over immense timescales, and it is hard to test unless we find artefacts, monitoring probes or other physical traces. Panspermia—natural transfer of microbes between worlds—and directed panspermia—deliberate seeding—would change where life began, but neither explains why technological intelligence would be common.",
+   "modality": "reported_fact",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The aestivation idea belongs here too: a civilisation might wait for a colder cosmic era to maximise computation. A recent preprint proposes a “quiet expansion filter” in which autonomous artificial intelligence and space industry cross a threshold that makes expansion difficult to see. That is explicitly model-dependent and not established evidence.",
+   "modality": "statement",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "A social-science review argues that claims about what “they” would do import assumptions about expansion, communication, rationality, long-term institutions and the meaning of progress. Human societies are not unified actors with a single goal; they fragment, compete, change values and often fail to coordinate even on their own planet.",
+   "modality": "disputed",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "A robust biosignature on an exoplanet, or evidence of life on Mars, Europa or Enceladus, would show that abiogenesis is not unique to Earth and would shift the Great Filter elsewhere. Systematic all-sky surveys, longer observations and better models of planetary habitability and technological leakage would tighten the bounds.",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The Fermi Paradox is less a puzzle with one answer than a live observational programme with a serious uncertainty problem at its centre.",
+   "modality": "statement",
+   "markers": [
+    1,
+    3,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "Readers should treat confident claims that the filter is definitely behind us or definitely ahead as model-dependent.",
+   "modality": "disputed",
+   "markers": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "If the filter is later, simple life may be common while complex life or technology is rare. Future filter.",
+   "modality": "speculation",
+   "markers": [
+    2,
+    3,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "This is more directly linked to our own survival but has no sample of failed civilisations. No filter.",
+   "modality": "statement",
+   "markers": [
+    4,
+    7,
+    9,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "The assumptions about expansion and detectability are doing much of the work. What shifts the decision.",
+   "modality": "inference",
+   "markers": [
+    1,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "Independent evidence of life elsewhere, especially complex life, moves the filter later; a confirmed technosignature rules out a pre-technological filter; continued null searches only bound loud, long-lived cases.",
+   "modality": "reported_fact",
+   "markers": [
+    2,
+    3,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "Earth provides one confirmed origin, but no second sample, so the rate is unknown; this makes abiogenesis a plausible past filter. Above it sit complex cells, multicellularity, large brains and tool-using intelligence.",
+   "modality": "reported_fact",
+   "markers": [
+    2,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "One recent paper proposes algorithmic bottlenecks in genetic coding and symbolic language as filter candidates; that is a hypothesis about evolutionary constraints, not a measured frequency.",
+   "modality": "speculation",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "A peer-reviewed proposal asks whether artificial intelligence could act as a filter, while a model preprint explores energy competition and redundancy erosion; these are proposals, not observations.",
+   "modality": "statement",
+   "markers": [
+    7,
+    9,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "Moving the filter changes the search strategy more than it changes the fit to silence.",
+   "modality": "statement",
+   "markers": [
+    1,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "Discovering even microbial life on Mars, Europa or Enceladus would weaken a very early filter and push the bottleneck later; it would not by itself show that complex life or intelligence is common.",
+   "modality": "statement",
+   "markers": [
+    2,
+    3,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "A preprint modelling a timeline to Kardashev Type I—a civilisation using planetary-scale energy—is a scenario about humanity, not evidence about extraterrestrial history.",
+   "modality": "inference",
+   "markers": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "The evidence does not yet distinguish those cases.",
+   "modality": "statement",
+   "markers": [
+    4,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "A convincing null result across many well-characterised habitable environments would leave early rarity plausible. Complex-life biosignatures.",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "Oxygen, methane or other gases can be produced abiotically, so claims need atmospheric modelling and exclusion of false positives; if complex life were found elsewhere, the filter would move later still. Technosignatures.",
+   "modality": "reported_fact",
+   "markers": [
+    2,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "A confirmed artificial signal or engineered waste-heat pattern would rule out a filter before technology; continued silence bounds only the loud, large, long-lived cases. Lifetime and coordination.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "Models of technological durability and self-destruction need concrete mechanisms and observable proxies; otherwise “short-lived” remains a label rather than a rate.",
+   "modality": "statement",
+   "markers": [
+    7,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "A civilisation may be stable, risk-averse, fragmented or uninterested in expansion, in which case the filter could be behavioural rather than existential.",
+   "modality": "speculation",
+   "markers": [
+    1,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "The useful proposals are those that specify what would count as evidence or what search bound would constrain them.",
+   "modality": "statement",
+   "markers": [
+    1,
+    7,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-step-keeps-civilisations/",
+   "text": "The silence says a filter exists under stated assumptions; it does not yet say whether the filter is our origin, our future, or both.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "A null result is an outcome that does not support the tested hypothesis; it is not proof that no signal of any kind exists .",
+   "modality": "speculation",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "In SETI terms, a null constrains only those technosignature models that the instrument, sky coverage, frequency range, observing cadence and signal-processing pipeline could have distinguished from noise or interference .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "Completeness is therefore a multidimensional sensitivity function, not a single percentage, and it depends on target selection and on the signal assumptions built into the search .",
+   "modality": "inference",
+   "markers": [
+    9,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "In statistical usage, a null result is an outcome that fails to support the hypothesis under test; it is not evidence that the hypothesis is false in every possible form .",
+   "modality": "speculation",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "For a radio survey, a non-detection can be summarised as an upper limit on detectable flux for a stated bandwidth, integration time, assumed distance and signal morphology .",
+   "modality": "reported_fact",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "A search for a continuous beacon and a search for a brief pulse are different experiments, even if they point at the same star .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "The Fermi Non-paradox analysis puts the general point sharply: a null result constrains only technosignature models whose observational signatures are distinguishable under current data; where candidate models are observationally indistinguishable, a null cannot separate them .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "NASA’s early technical-report record is bibliographic , while later publications describe SETI work with the 70-metre SUFFA telescope , the SERENDIP instrumentation and an Arecibo sky survey , and high-frequency programmes using the VLA and ALMA .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3,
+    4,
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "A survey aimed at a list of nearby stars excludes everything outside that list; a survey of a dense Galactic region may sample many stars but with different sensitivity and crowding .",
+   "modality": "statement",
+   "markers": [
+    9,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "A programme sensitive to one band, or to one range of signal strengths, cannot rule out emitters outside those bounds .",
+   "modality": "statement",
+   "markers": [
+    1,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "A transmitter that is on only briefly, or that sweeps its beam across the sky, may be missed by an observation that samples the target for an inadequate time or at the wrong moment .",
+   "modality": "speculation",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "A narrowly beamed signal pointing elsewhere is not detected; a signal with different bandwidth, modulation or polarisation may not match the search template .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "Candidate events must be separated from instrumental and terrestrial interference; the completeness of that filtering changes what counts as a detection .",
+   "modality": "statement",
+   "markers": [
+    6,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "High-frequency work with ALMA and the VLA and older surveys with SUFFA and SERENDIP illustrate how instrumentation defines a search space rather than covering it uniformly .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    4,
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "A 2011 Nature commentary titled “SETI is dead — long live SETI” also reflects a long-running argument over whether established search strategies need replacing .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "Statistical frameworks such as the Drake–Seager formulation can organise these probabilities, but they do not measure completeness by themselves .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "Radio programmes at different telescopes and frequency ranges constrain the signal classes defined by their own bandwidth, time behaviour, polarisation and direction .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4,
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "It says much less about intermittent, weak, off-axis, differently modulated or deliberately low-power emission .",
+   "modality": "inference",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "Nulls apply to model classes: a search that excludes one family of artificial signals does not bound every possible industrial, atmospheric or engineered signature .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "Biosignature searches are a related but distinct kind of evidence, tied to habitability and remote detection of life rather than to a direct SETI signal .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "A secondary overview of the field likewise treats the problem as a mixture of findings and missing coverage rather than a single global non-detection .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "A confirmed signal would do more than answer “are we alone?” It would establish that at least one technological civilisation exists at some distance and epoch, and would rule out a Great Filter lying before technological intelligence .",
+   "modality": "reported_fact",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "A candidate that cannot be distinguished from interference or an instrumental artefact is not yet a technosignature; that is the same principle of observational distinguishability that limits the meaning of a null .",
+   "modality": "reported_fact",
+   "markers": [
+    5,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "The defensible reading of SETI’s record is narrow: surveys have not detected persistent artificial signals of the kinds and strengths they were built to find in the sky, frequency and time windows they observed .",
+   "modality": "statement",
+   "markers": [
+    8,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "The most useful next gains are therefore improvements in the denominator: broader and more sensitive searches at high frequencies, instrumentation that can operate over wider sky and time windows, and statistical reporting that makes each null comparable with others .",
+   "modality": "inference",
+   "markers": [
+    1,
+    6,
+    7,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-do-decades-of-seti-null-results/",
+   "text": "Until those bounds are reported as carefully as the detections they replace, cosmic silence should be described as an incomplete absence: evidence against some kinds of loud technology, not against intelligence itself .",
+   "modality": "reported_fact",
+   "markers": [
+    2,
+    8
+   ],
+   "refs": []
+  }
+ ]
+}
