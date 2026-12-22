@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: http://fermi-paradox.branchoria.com/sitemap.xml
+Sitemap: https://fermi-paradox.branchoria.com/sitemap.xml
