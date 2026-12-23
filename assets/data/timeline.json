@@ -1,32 +1,23 @@
 [
  {
-  "year": 2011,
-  "date": "2011",
-  "text": "A 2011 Nature commentary titled “SETI is dead — long live SETI” also reflects a long-running argument over whether established search strategies need replacing .",
+  "year": 1950,
+  "date": "1950",
+  "text": "The story usually begins at Los Alamos in the summer of 1950, when Enrico Fermi asked “Where is everybody?” during a lunchtime conversation that had turned to flying saucers and faster-than-light travel .",
   "markers": [
-   11
-  ],
-  "page": "/what-do-decades-of-seti-null-results/",
-  "page_title": "What Do Decades of SETI Null Results Actually Rule Out?"
- },
- {
-  "year": 2017,
-  "date": "2017",
-  "text": "A 2017 paper on the “aestivation hypothesis” makes the speculative case that a civilisation might postpone intensive computation until the far future, when the cosmic background is colder, allowing a much larger theoretical computing yield. That is an optimisation argument, not evidence; it assumes a stable, long-lived and extremely patient civilisation.",
-  "markers": [
-   6
+   2,
+   5
   ],
   "page": "/the-fermi-paradox-competing-explanations/",
-  "page_title": "Why Is the Galaxy Quiet? Testing the Fermi Paradox"
+  "page_title": "If the Galaxy Is So Old, Why Is It Silent?"
  },
  {
-  "year": 2018,
-  "date": "2018",
-  "text": "A 2018 analysis by Anders Sandberg, Eric Drexler and Toby Ord argued that proper uncertainty propagation largely dissolves the apparent contradiction: once very wide uncertainty is represented, a substantial probability of solitude is compatible with the same evidence that inspires confident claims of a crowded Galaxy. That result is model-dependent, but its core warning is robust: a point estimat",
+  "year": 2019,
+  "date": "2019",
+  "text": "The same logic applies to coordinated signalling schemes: Seto (2019) examines a coordinated scheme across the galaxy and shows that what SETI experiments can detect depends on the assumed coordination and transmitter behaviour .",
   "markers": [
-   3
+   5
   ],
-  "page": "/the-fermi-paradox-competing-explanations/",
-  "page_title": "Why Is the Galaxy Quiet? Testing the Fermi Paradox"
+  "page": "/seti-search-limits/",
+  "page_title": "Has SETI Actually Ruled Out Anybody?"
  }
 ]

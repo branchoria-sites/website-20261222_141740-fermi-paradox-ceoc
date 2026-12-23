@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-12-23T01:29:30",
+  "passed": true,
+  "baseline": {
+    "article_pages": 4,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "The_Fermi_Paradox_competing_explan_c8c6c8": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "The_Fermi_Paradox_competing_explan_c8c6c8_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "current": {
+    "article_pages": 4,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "The_Fermi_Paradox_competing_explan_c8c6c8": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "The_Fermi_Paradox_competing_explan_c8c6c8_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "shared_pages_compared": 4,
+  "regressions": []
+}

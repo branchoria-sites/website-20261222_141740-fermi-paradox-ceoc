@@ -2,52 +2,52 @@
  "nodes": [
   {
    "id": "/the-fermi-paradox-competing-explanations/",
-   "label": "Why Is the Galaxy Quiet? Testing the Fermi Paradox",
+   "label": "If the Galaxy Is So Old, Why Is It Silent?",
    "kind": "page",
-   "words": 2194
+   "words": 1683
   },
   {
-   "id": "/which-step-keeps-civilisations/",
-   "label": "Which Step Keeps Civilisations From Reaching the Stars?",
+   "id": "/is-the-great-filter-behind-us-or-ahead/",
+   "label": "Is the Great Filter Behind Us or Ahead?",
    "kind": "page",
-   "words": 1169
+   "words": 1342
   },
   {
-   "id": "/what-do-decades-of-seti-null-results/",
-   "label": "What Do Decades of SETI Null Results Actually Rule Out?",
+   "id": "/seti-search-limits/",
+   "label": "Has SETI Actually Ruled Out Anybody?",
    "kind": "page",
-   "words": 1225
+   "words": 944
   }
  ],
  "edges": [
   {
    "source": "/the-fermi-paradox-competing-explanations/",
-   "target": "/what-do-decades-of-seti-null-results/",
+   "target": "/is-the-great-filter-behind-us-or-ahead/",
    "kind": "links_to"
   },
   {
    "source": "/the-fermi-paradox-competing-explanations/",
-   "target": "/which-step-keeps-civilisations/",
+   "target": "/seti-search-limits/",
    "kind": "links_to"
   },
   {
-   "source": "/which-step-keeps-civilisations/",
+   "source": "/is-the-great-filter-behind-us-or-ahead/",
+   "target": "/seti-search-limits/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/is-the-great-filter-behind-us-or-ahead/",
    "target": "/the-fermi-paradox-competing-explanations/",
    "kind": "links_to"
   },
   {
-   "source": "/which-step-keeps-civilisations/",
-   "target": "/what-do-decades-of-seti-null-results/",
+   "source": "/seti-search-limits/",
+   "target": "/is-the-great-filter-behind-us-or-ahead/",
    "kind": "links_to"
   },
   {
-   "source": "/what-do-decades-of-seti-null-results/",
+   "source": "/seti-search-limits/",
    "target": "/the-fermi-paradox-competing-explanations/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/what-do-decades-of-seti-null-results/",
-   "target": "/which-step-keeps-civilisations/",
    "kind": "links_to"
   }
  ]

@@ -3091,7 +3091,12 @@ body.page-article .article-body > .page-media-action-shell-direct > a > img,
 body.page-article .article-body > p > .page-media-action-shell-direct > img,
 body.page-article .article-body > p > .page-media-action-shell-direct > a > img {
   max-height: var(--lead-image-max-height);
-  width: auto;
+  /* CLS: a definite width lets the img width/height attributes resolve the
+     height through aspect-ratio before a lazy image decodes. With `width: auto`
+     a not-yet-loaded lazy article image collapsed to a few pixels and pushed
+     the heading, caption and following prose when it expanded on load. */
+  width: 100%;
+  height: auto;
   max-width: 100%;
   object-fit: contain;
 }
@@ -7882,8 +7887,8 @@ body.profile-editorial .topic-card-grid-featured,
 
 /* Visual DNA overrides (deterministic per site) */
 :root {
-  --font-heading-stack: "Sora", "Sora Fallback", "Avenir Next", "Segoe UI", sans-serif;
-  --font-body-stack: "Public Sans", "Public Sans Fallback", "Segoe UI", sans-serif;
+  --font-heading-stack: "Plus Jakarta Sans", "Plus Jakarta Sans Fallback", "Avenir Next", "Segoe UI", sans-serif;
+  --font-body-stack: "Lora", "Lora Fallback", Georgia, serif;
   --brand: #205fa8;
   --brand-dark: #19457b;
   --accent: #b25300;

@@ -3,7 +3,7 @@ layout: default
 title: "Privacy Policy"
 permalink: /privacy-policy/
 description: "How this site handles privacy, analytics, cookies and affiliate links."
-last_modified_at: "2026-12-22 14:16:20"
+last_modified_at: "2026-12-23 01:29:05"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -49,4 +49,4 @@ We do not sell personal information, we do not run user profiles or newsletters,
 
 ## Changes
 
-This policy may be updated as the site changes. The version in effect is the one published here, generated on 2026-12-22.
+This policy may be updated as the site changes. The version in effect is the one published here, generated on 2026-12-23.

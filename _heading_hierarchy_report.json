@@ -1,5 +1,5 @@
 {
-  "site_id": "freecode-20261222-s3-fermi-paradox",
+  "site_id": "freecode-20261223-regen-fermi-paradox",
   "status": "measured",
   "pages_read": 4,
   "pages_with_violations": 0,
@@ -12,92 +12,221 @@
         "headings": [
           {
             "level": 1,
-            "text": "Why Is the Galaxy Quiet? Testing the Fermi Paradox",
+            "text": "If the Galaxy Is So Old, Why Is It Silent?",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
-            "text": "Introduction",
-            "position": 838,
-            "id": null
-          },
-          {
-            "level": 2,
             "text": "Follow this branch",
-            "position": 3803,
+            "position": 886,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 3948,
+            "position": 1031,
             "id": null
           },
           {
             "level": 2,
-            "text": "The silence is a constraint, not a single theory",
-            "position": 4928,
+            "text": "Introduction",
+            "position": 1973,
             "id": null
           },
           {
             "level": 2,
-            "text": "Drake’s equation is a machine for hiding uncertainty",
-            "position": 11569,
+            "text": "Why the silence is a stress test, not proof",
+            "position": 5073,
             "id": null
           },
           {
             "level": 2,
-            "text": "Exoplanets made planets common—and life the unknown",
-            "position": 15489,
+            "text": "The Drake equation is a budget of ignorance",
+            "position": 15068,
             "id": null
           },
           {
             "level": 2,
-            "text": "The Great Filter: dead past or short future",
-            "position": 19456,
+            "text": "Exoplanets sharpen the question but do not answer it",
+            "position": 19500,
             "id": null
           },
           {
             "level": 2,
-            "text": "Searches constrain only the signatures they can see",
-            "position": 24924,
+            "text": "Where could the Great Filter sit?",
+            "position": 25077,
             "id": null
           },
           {
             "level": 2,
-            "text": "Megastructures and waste heat: big engineering leaves a thermodynamic shadow",
-            "position": 27565,
+            "text": "Expansion is the load-bearing assumption",
+            "position": 29784,
             "id": null
           },
           {
             "level": 2,
-            "text": "Colonisation timescales make the Hart-Tipler argument sharp",
-            "position": 30687,
+            "text": "What SETI and technosignature searches have ruled out",
+            "position": 34574,
             "id": null
           },
           {
             "level": 2,
-            "text": "Hidden, quiet or post-biological: Zoo, panspermia, aestivation and simulation",
-            "position": 34750,
+            "text": "Zoo, simulation and the limits of intention",
+            "position": 38598,
             "id": null
           },
           {
             "level": 2,
-            "text": "Social science and the human assumptions in “they should be here”",
-            "position": 38765,
+            "text": "What would change the verdict",
+            "position": 45190,
             "id": null
           },
           {
             "level": 2,
-            "text": "What would change the verdict?",
-            "position": 40877,
+            "text": "Marketplace Samples",
+            "position": 50271,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "The Fermi Paradox Framed Wall Art Poster Canvas Print Picture",
+            "position": 55676,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Fermi Paradox Where Is Everybody Poster Space Science 12x18",
+            "position": 59913,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "The Fermi Paradox Framed Wall Art Poster Canvas Print Picture",
+            "position": 64156,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "The Fermi Paradox Framed Wall Art Poster Canvas Print Picture",
+            "position": 68797,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 44926,
+            "position": 73054,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 18,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Is the Great Filter Behind Us or Ahead?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 852,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 997,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1982,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The one-example bottleneck",
+            "position": 15863,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Early rarity: where a pre-human filter could sit",
+            "position": 24929,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "From chemistry to complex life is not one step",
+            "position": 29993,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Late self-destruction: the filter after technology",
+            "position": 32829,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What would change the verdict",
+            "position": 39882,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 43885,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "The Fermi Paradox Framed Wall Art Poster Canvas Print Picture",
+            "position": 49290,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "The Fermi Paradox Framed Wall Art Poster Canvas Print Picture",
+            "position": 53931,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "The Fermi Paradox Framed Wall Art Poster Canvas Print Picture",
+            "position": 58982,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Fermi Paradox Where Is Everybody Poster Space Science 12x18",
+            "position": 63219,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 66668,
             "id": null
           }
         ],
@@ -111,87 +240,6 @@
         },
         "summary": {
           "total_headings": 15,
-          "violation_count": 0,
-          "h1_count": 1
-        }
-      }
-    },
-    {
-      "path": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_bottleneck_35a235.md",
-      "audit": {
-        "schema_version": 1,
-        "headings": [
-          {
-            "level": 1,
-            "text": "Which Step Keeps Civilisations From Reaching the Stars?",
-            "position": 0,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Follow this branch",
-            "position": 906,
-            "id": null
-          },
-          {
-            "level": 3,
-            "text": "More in this section",
-            "position": 1051,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Introduction",
-            "position": 2074,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Where should the filter be placed: before us or after us?",
-            "position": 5948,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Where the filter could sit: from chemistry to coordination",
-            "position": 18220,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Rare life versus short civilisations: which claim fits the evidence?",
-            "position": 26182,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "What observations would actually narrow the odds",
-            "position": 36151,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Why the filter remains a model, not a measurement",
-            "position": 43462,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Endnotes",
-            "position": 51422,
-            "id": null
-          }
-        ],
-        "measured_zero": false,
-        "skipped_levels": [],
-        "multiple_h1": [],
-        "no_initial_h1": false,
-        "empty_headings": [],
-        "advisories": {
-          "no_subsection_after_h1": []
-        },
-        "summary": {
-          "total_headings": 10,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -231,98 +279,92 @@
       }
     },
     {
-      "path": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_null_result_limits_b51789.md",
+      "path": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51.md",
       "audit": {
         "schema_version": 1,
         "headings": [
           {
             "level": 1,
-            "text": "What Do Decades of SETI Null Results Actually Rule Out?",
+            "text": "Has SETI Actually Ruled Out Anybody?",
             "position": 0,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 899,
+            "position": 418,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 1044,
+            "position": 563,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 2062,
+            "position": 2027,
             "id": null
           },
           {
             "level": 2,
-            "text": "A null result is a bound, not an absence",
-            "position": 5839,
+            "text": "What radio and optical surveys actually cover",
+            "position": 7405,
             "id": null
           },
           {
             "level": 2,
-            "text": "Completeness is a product of survey choices",
-            "position": 14550,
+            "text": "Technosignatures and waste-heat limits",
+            "position": 14774,
             "id": null
           },
           {
             "level": 2,
-            "text": "What radio, optical and technosignature nulls constrain",
-            "position": 27334,
+            "text": "Why “ruled out” claims can mislead",
+            "position": 19854,
             "id": null
           },
           {
             "level": 2,
-            "text": "What a confirmed signal would change",
-            "position": 34810,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Where the bounds leave the silence",
-            "position": 38945,
+            "text": "What would tighten the limits",
+            "position": 24608,
             "id": null
           },
           {
             "level": 2,
             "text": "Marketplace Samples",
-            "position": 46183,
+            "position": 29551,
             "id": "merchant-block-title"
           },
           {
             "level": 3,
-            "text": "Vintage Hendrix Concert Poster, 1980-90s authorised, out of print",
-            "position": 51959,
+            "text": "Fermi Paradox Where Is Everybody Poster Space Science 12x18",
+            "position": 34952,
             "id": null
           },
           {
             "level": 3,
-            "text": "Out of the Blue Position of the Month Kama Sutra Scratch Off Poster 42x61cm",
-            "position": 57396,
+            "text": "The Fermi Paradox Framed Wall Art Poster Canvas Print Picture",
+            "position": 39599,
             "id": null
           },
           {
             "level": 3,
-            "text": "What if it all works out Poster A4/A1 – High Quality Wall Art Print",
-            "position": 62813,
+            "text": "The Fermi Paradox Framed Wall Art Poster Canvas Print Picture",
+            "position": 44658,
             "id": null
           },
           {
             "level": 3,
-            "text": "Get Out Horror Movie Poster | Official Wall Art A4 or A3 Size",
-            "position": 68196,
+            "text": "The Fermi Paradox Framed Wall Art Poster Canvas Print Picture",
+            "position": 49299,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 72374,
+            "position": 53556,
             "id": null
           }
         ],
@@ -335,7 +377,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 15,
+          "total_headings": 14,
           "violation_count": 0,
           "h1_count": 1
         }

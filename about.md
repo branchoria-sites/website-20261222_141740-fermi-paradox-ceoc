@@ -3,7 +3,7 @@ layout: default
 title: "About Fermi Paradox"
 permalink: /about/
 description: "What Fermi Paradox covers and how its content is produced."
-last_modified_at: "2026-12-22 14:16:20"
+last_modified_at: "2026-12-23 01:29:05"
 structured_data_article: false
 toc_items:
   - level: 2

@@ -3,7 +3,7 @@ short_title: 'Fermi Paradox'
 brand_name: 'Fermi Paradox'
 brand_domain: 'branchoria.com'
 description: 'Practical guides on Fermi Paradox, organized for fast browsing and comparison.'
-tagline: 'Testing why the Galaxy seems quiet, from Great Filters to SETI search limits.'
+tagline: 'Why the galaxy seems empty, and how much searches can actually rule out.'
 encoding: utf-8
 lang: 'en'
 locale: 'en'
@@ -16,8 +16,8 @@ site_visual_identity_confidence: 'high'
 layout_archetype: 'dossier'
 visual_palette: 'signal-cobalt'
 visual_motif: 'constellation'
-font_heading: 'Sora'
-font_body: 'Public Sans'
+font_heading: 'Plus Jakarta Sans'
+font_body: 'Lora'
 appearance_menu_enabled: true
 appearance_menu_default_open: false
 appearance_toast_ms: 5000
@@ -47,7 +47,7 @@ homepage_copy_policy: 'polished'
 home_layout_mode: 'vertical'
 auto_home_layout_mode: 'cluster'
 hierarchy_viz_mode: 'tree-diagram'
-ui_bundle_version: 'build-1797948979'
+ui_bundle_version: 'build-1797989344'
 google_site_verification: ''
 phoenix_network_hub_url: ''
 phoenix_network_hub_label: ''
@@ -63,6 +63,7 @@ defaults:
       path: ""
     values:
       layout: default
+      image: '/assets/images/social-preview-social-80be248d8c.jpg'
 ui_strings:
   home: Home
   overview: Overview

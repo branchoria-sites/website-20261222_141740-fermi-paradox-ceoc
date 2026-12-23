@@ -10,7 +10,7 @@ page_heading_title: 'The Fermi Paradox competing explanations and obser: All Top
 nav_short_title: All Topics
 permalink: /the-fermi-paradox-competing-explanations-and-obser/contents/
 description: Guide to sub-topic pages of The Fermi Paradox competing explanations
-  and obser, covering Great Filter and SETI Limits.
+  and obser, covering Great Filter and SETI Search Limits.
 breadcrumb_title: 'The Fermi Paradox competing explanations and obser: All Topics'
 date: '2026'
 media_optional: true
@@ -26,15 +26,15 @@ parent_nav_short_title: The Fermi Paradox competing explanations and obser
 parent_permalink: /the-fermi-paradox-competing-explanations/
 seo_title: 'The Fermi Paradox competing explanations and obser: All'
 header:
-  og_image: /assets/images/The_Fermi_Paradox_competing_explan_c8c6c8-overview-social-9306c8fe3d.jpg
-social_image_alt: Preview card for "Why Is the Galaxy Quiet? Testing the Fermi Paradox",
-  with A large radio telescope dish under a star-filled night sky with the Milky Way
-  overhead and a faint spiral galaxy beside the title.
+  og_image: /assets/images/The_Fermi_Paradox_competing_explan_c8c6c8-overview-social-4cbdd3c8cd.jpg
+social_image_alt: Preview card for "If the Galaxy Is So Old, Why Is It Silent?", with
+  A large radio telescope dish aimed at a star-filled night sky above a dark desert
+  horizon beside the title.
 ---
 
 ## Explore Topics in The Fermi Paradox competing explanations and obser
 
 The following pages expand on the main [The Fermi Paradox competing explanations and obser]({{ '/the-fermi-paradox-competing-explanations/' | relative_url }}) page and cover its key branches in.
 
-- [Great Filter]({{ '/which-step-keeps-civilisations/' | relative_url }})
-- [SETI Limits]({{ '/what-do-decades-of-seti-null-results/' | relative_url }})
+- [Great Filter]({{ '/is-the-great-filter-behind-us-or-ahead/' | relative_url }})
+- [SETI Search Limits]({{ '/seti-search-limits/' | relative_url }})
