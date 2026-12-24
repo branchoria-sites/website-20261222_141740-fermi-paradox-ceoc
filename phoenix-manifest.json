@@ -4,9 +4,9 @@
     "id": "freecode-20261223-regen-fermi-paradox",
     "identity_source": "legacy_job_id",
     "network": "unassigned",
-    "title": "Fermi Paradox",
+    "title": "Cosmic Silence",
     "canonical_url": "https://fermi-paradox.branchoria.com",
-    "description": "Practical guides on Fermi Paradox, organized for fast browsing and comparison.",
+    "description": "Practical guides on Cosmic Silence, organized for fast browsing and comparison.",
     "primary_focus_id": "science",
     "focus_ids": [
       "science",
@@ -15,9 +15,9 @@
     "primary_topic_ids": [],
     "primary_subject_ids": []
   },
-  "release_id": "release-258b2ddadc940af77204",
-  "previous_release_id": "release-258b2ddadc940af77204",
-  "generated_at": "2026-12-23T01:29:04Z",
+  "release_id": "release-50796c34bc70b8e9f14c",
+  "previous_release_id": "release-50796c34bc70b8e9f14c",
+  "generated_at": "2026-12-24T00:44:21Z",
   "entity_entrypoints": [],
   "pages": [
     {
@@ -25,8 +25,8 @@
       "logical_id": "the-fermi-paradox-competing-explan-c8c6c8",
       "identity_source": "article_manifest",
       "canonical_url": "https://fermi-paradox.branchoria.com/the-fermi-paradox-competing-explanations/",
-      "title": "If the Galaxy Is So Old, Why Is It Silent?",
-      "summary": "The Fermi Paradox is not a single argument but a family of inferences from a striking mismatch: the Milky Way is old, huge and apparently rich in planets, yet we have no confirmed evidence of another technological civilisation.",
+      "title": "If the Galaxy Is Full of Planets, Where Is Everybody?",
+      "summary": "The Fermi paradox is the mismatch between two expectations: a galaxy of hundreds of billions of stars, many of them hosting planets, appears to offer abundant opportunity for technological life, yet decades of searching have produced no confirmed sign of anyone else.",
       "hierarchy": {
         "level": 1,
         "parent_id": null
@@ -40,17 +40,17 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:3923f659655eae8665588e799d6284e7370ebf4dd872f3979c0cb4d4258ffd54",
+      "content_fingerprint": "sha256:97cfb21337d1b33b089f5d87598a564342500368f74395952444f90409dbaa89",
       "reconciliation_fingerprint": "sha256:2a72e82335b85e0efd250427c60668729571c59497b1c3e364ed7825d3ee3ba2",
-      "updated_at": "2026-12-23T01:25:39Z"
+      "updated_at": "2026-12-24T00:42:10Z"
     },
     {
-      "id": "freecode-20261223-regen-fermi-paradox:page:be3fae3f05562d3c9f4f7eae",
-      "logical_id": "the-fermi-paradox-competing-explan-c8c6c8-great-filter-placement-0fefa7",
+      "id": "freecode-20261223-regen-fermi-paradox:page:a8581663883ace58dc89cf99",
+      "logical_id": "the-fermi-paradox-competing-explan-c8c6c8-great-filter-survival-bottleneck-64a236",
       "identity_source": "article_manifest",
-      "canonical_url": "https://fermi-paradox.branchoria.com/is-the-great-filter-behind-us-or-ahead/",
+      "canonical_url": "https://fermi-paradox.branchoria.com/is-the-great-filter-behind-us-or-still/",
       "title": "Great Filter",
-      "summary": "The silence may mean life rarely reaches technology, or that technological societies rarely survive long enough to be seen.",
+      "summary": "The Great Filter asks whether the hard step is behind us or still ahead, and that answer changes what cosmic silence means.",
       "hierarchy": {
         "level": 2,
         "parent_id": "freecode-20261223-regen-fermi-paradox:page:665458e975c02ec865279313"
@@ -65,9 +65,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:276b143d515bdf8e8f10d69b2b4752fbaaaae5ba8505ffaf1cc3be295ddd2061",
-      "reconciliation_fingerprint": "sha256:ad7a643757dc6ba32379ffc5c97a4be67ef3ee6f761f4a52f46ac7a371be5781",
-      "updated_at": "2026-12-23T01:25:52Z"
+      "content_fingerprint": "sha256:59f80dbe7102b5ad3d9172b9fcdf70e30e1bfd8eaca090801d9a19d457410755",
+      "reconciliation_fingerprint": "sha256:be7e28d94d79c19b1453048771ea23dfd45de2d20bda2f0009ca222e0b649757",
+      "updated_at": "2026-12-24T00:42:27Z"
     },
     {
       "id": "freecode-20261223-regen-fermi-paradox:page:49b0d6ddd7fa89feb2c5c3f0",
@@ -75,7 +75,7 @@
       "identity_source": "generated_parent_logical_id",
       "canonical_url": "https://fermi-paradox.branchoria.com/the-fermi-paradox-competing-explanations-and-obser/contents/",
       "title": "All Topics",
-      "summary": "Guide to sub-topic pages of The Fermi Paradox competing explanations and obser, covering Great Filter and SETI Search Limits.",
+      "summary": "Guide to sub-topic pages of The Fermi Paradox competing explanations and obser, covering Great Filter and SETI Limits.",
       "hierarchy": {
         "level": 2,
         "parent_id": "freecode-20261223-regen-fermi-paradox:page:665458e975c02ec865279313"
@@ -87,24 +87,24 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:455959a4a5b2c665c15e77b3a943f06962d2a80ace9494b7503e3c15fb78ef6f",
+      "content_fingerprint": "sha256:69c0fa9a8b815b3b659d903a1f382f422f8060dfa735ae8ed4eaf1af16441c2d",
       "reconciliation_fingerprint": "sha256:2f7fbadbee6513bde85ebf1af980bcac4f2975449b82db2775864544915564c3",
-      "updated_at": "2026-12-23"
+      "updated_at": "2026-12-24T00:43:45Z"
     },
     {
       "id": "freecode-20261223-regen-fermi-paradox:page:b7050ad392c3fa9dcf004f2f",
       "logical_id": "the-fermi-paradox-competing-explan-c8c6c8-seti-search-completeness-5a2e51",
       "identity_source": "article_manifest",
-      "canonical_url": "https://fermi-paradox.branchoria.com/seti-search-limits/",
-      "title": "SETI Search Limits",
-      "summary": "Radio, optical and waste-heat searches have excluded only specific slices of possible signals, not all extraterrestrial technology.",
+      "canonical_url": "https://fermi-paradox.branchoria.com/seti-limits/",
+      "title": "SETI Limits",
+      "summary": "Radio, optical and technosignature searches have ruled out only specific kinds of signals, so the silence is less complete than it sounds.",
       "hierarchy": {
         "level": 2,
         "parent_id": "freecode-20261223-regen-fermi-paradox:page:665458e975c02ec865279313"
       },
       "tags": [
         "the-fermi-paradox-competing-explanations-and-obser",
-        "seti-search-limits"
+        "seti-limits"
       ],
       "entities": [],
       "entity_ids": [],
@@ -112,9 +112,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:c0d251d9860ad69128425b10870b2a360aed94ae6418453a7d200af79b6ae5b2",
+      "content_fingerprint": "sha256:875749c61ccad57f71681e653101c8fa0aabf094833a04824e9b47f90047fde1",
       "reconciliation_fingerprint": "sha256:4372107d087545035d747bf88fddf434a6dd89f54a78dbdec3f92f7f841cb04e",
-      "updated_at": "2026-12-23T01:25:51Z"
+      "updated_at": "2026-12-24T00:42:09Z"
     }
   ]
 }

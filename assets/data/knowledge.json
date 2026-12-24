@@ -5,9 +5,9 @@
  "pages": [
   {
    "url": "/the-fermi-paradox-competing-explanations/",
-   "title": "If the Galaxy Is So Old, Why Is It Silent?",
-   "description": "The Fermi Paradox is not a single argument but a family of inferences from a striking mismatch: the Milky Way is old, huge and apparently rich in planets,...",
-   "word_count": 1683,
+   "title": "If the Galaxy Is Full of Planets, Where Is Everybody?",
+   "description": "The Fermi paradox is the mismatch between two expectations: a galaxy of hundreds of billions of stars, many of them hosting planets, appears to offer...",
+   "word_count": 1942,
    "section_count": 10,
    "sections": [
     {
@@ -16,35 +16,35 @@
     },
     {
      "level": 2,
-     "text": "Why the silence is a stress test, not proof"
+     "text": "What the paradox does and does not claim"
     },
     {
      "level": 2,
-     "text": "The Drake equation is a budget of ignorance"
+     "text": "The books: Drake factors, exoplanets and [the Great Filter]({{ 'is-the-great-filter-behind-us-or-still/' | relative_url }})"
     },
     {
      "level": 2,
-     "text": "Exoplanets sharpen the question but do not answer it"
+     "text": "The Great Filter and the risk of not surviving"
     },
     {
      "level": 2,
-     "text": "Where could [the Great Filter]({{ 'is-the-great-filter-behind-us-or-ahead/' | relative_url }}) sit?"
+     "text": "What the searches have actually ruled out"
     },
     {
      "level": 2,
-     "text": "Expansion is the load-bearing assumption"
+     "text": "Explanations that blame the observers"
     },
     {
      "level": 2,
-     "text": "What SETI and technosignature searches have ruled out"
+     "text": "Explanations that blame the travellers"
     },
     {
      "level": 2,
-     "text": "Zoo, simulation and the limits of intention"
+     "text": "Why naive probability arguments fail"
     },
     {
      "level": 2,
-     "text": "What would change the verdict"
+     "text": "What would change the picture"
     },
     {
      "level": 2,
@@ -54,18 +54,18 @@
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "statement": 44,
-    "reported_fact": 9,
-    "inference": 10,
-    "disputed": 1,
-    "speculation": 11
+    "statement": 55,
+    "inference": 11,
+    "reported_fact": 7,
+    "speculation": 8,
+    "disputed": 2
    }
   },
   {
-   "url": "/is-the-great-filter-behind-us-or-ahead/",
-   "title": "Is the Great Filter Behind Us or Ahead?",
-   "description": "The silence may mean life rarely reaches technology, or that technological societies rarely survive long enough to be seen.",
-   "word_count": 1342,
+   "url": "/is-the-great-filter-behind-us-or-still/",
+   "title": "Is the Great Filter Behind Us or Still Ahead?",
+   "description": "The Great Filter asks whether the hard step is behind us or still ahead, and that answer changes what cosmic silence means.",
+   "word_count": 1338,
    "section_count": 7,
    "sections": [
     {
@@ -74,23 +74,23 @@
     },
     {
      "level": 2,
-     "text": "The one-example bottleneck"
+     "text": "How to assess a Great Filter claim, step by step"
     },
     {
      "level": 2,
-     "text": "Early rarity: where a pre-human filter could sit"
-    },
-    {
-     "level": 3,
-     "text": "From chemistry to complex life is not one step"
+     "text": "Where the bottleneck could sit: from chemistry to survival"
     },
     {
      "level": 2,
-     "text": "Late self-destruction: the filter after technology"
+     "text": "Why survival bottlenecks change the stakes"
     },
     {
      "level": 2,
-     "text": "What would change the verdict"
+     "text": "Pitfalls and edge cases in Great Filter reasoning"
+    },
+    {
+     "level": 2,
+     "text": "Where the evidence is weakest and how it could change"
     },
     {
      "level": 2,
@@ -100,19 +100,18 @@
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "statement": 52,
-    "reported_fact": 8,
-    "speculation": 2,
-    "inference": 5,
-    "disputed": 1
+    "statement": 48,
+    "reported_fact": 6,
+    "inference": 10,
+    "speculation": 6
    }
   },
   {
-   "url": "/seti-search-limits/",
-   "title": "Has SETI Actually Ruled Out Anybody?",
-   "description": "Radio, optical and waste-heat searches have excluded only specific slices of possible signals, not all extraterrestrial technology.",
-   "word_count": 944,
-   "section_count": 6,
+   "url": "/seti-limits/",
+   "title": "What Have SETI Searches Actually Ruled Out?",
+   "description": "Radio, optical and technosignature searches have ruled out only specific kinds of signals, so the silence is less complete than it sounds.",
+   "word_count": 1185,
+   "section_count": 7,
    "sections": [
     {
      "level": 2,
@@ -120,19 +119,23 @@
     },
     {
      "level": 2,
-     "text": "What radio and optical surveys actually cover"
+     "text": "A null result is a bounded statement, not an empty galaxy"
     },
     {
      "level": 2,
-     "text": "Technosignatures and waste-heat limits"
+     "text": "How far radio surveys have actually reached"
     },
     {
      "level": 2,
-     "text": "Why “ruled out” claims can mislead"
+     "text": "Why search completeness changes what the silence means"
     },
     {
      "level": 2,
-     "text": "What would tighten the limits"
+     "text": "Optical SETI and technosignatures have different blind spots"
+    },
+    {
+     "level": 2,
+     "text": "What would make the silence more informative"
     },
     {
      "level": 2,
@@ -142,9 +145,10 @@
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "statement": 27,
-    "reported_fact": 8,
-    "inference": 5
+    "statement": 36,
+    "reported_fact": 10,
+    "inference": 9,
+    "speculation": 3
    }
   }
  ],
@@ -152,685 +156,142 @@
  "claims": [
   {
    "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "The Milky Way alone holds hundreds of billions of stars, and estimates of the observable universe run to roughly two trillion galaxies .",
+   "text": "The Fermi paradox is the mismatch between two expectations: a galaxy of hundreds of billions of stars, many of them hosting planets, appears to offer abundant opportunity for technological life, yet decades of searching have produced no confirmed sign of anyone else .",
    "modality": "inference",
-   "markers": [
-    8
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "Its force comes from pairing that silence with the claim—or assumption—that expansion can cross a galaxy in tens of millions of years, far less than galactic history .",
-   "modality": "statement",
-   "markers": [
-    4
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "The useful question is therefore not simply “are we alone?” but “which step in the chain from stars to detectable technology is doing the filtering, and how much of the silence is search incompleteness?” .",
-   "modality": "inference",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "The story usually begins at Los Alamos in the summer of 1950, when Enrico Fermi asked “Where is everybody?” during a lunchtime conversation that had turned to flying saucers and faster-than-light travel .",
-   "modality": "statement",
-   "markers": [
-    2,
-    5
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "Britannica divides the resulting paradox into two broad forms: why Earth has not already been visited, and why there is no evidence of extraterrestrial intelligence at all .",
-   "modality": "statement",
-   "markers": [
-    2
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "Popular retellings often compress this into an arithmetic mismatch between billions of stars and a silent sky , but the paradox is better understood as an apparent contradiction between a high expected likelihood and the absence of confirmed evidence—not as proof that aliens do not exist .",
-   "modality": "reported_fact",
-   "markers": [
-    6,
-    7
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "A useful technical framing treats the absence of evidence as a diagnostic stress test for our assumptions: every proposed resolution must identify either a failed premise or a step between prebiotic chemistry and galaxy-spanning technology that is overwhelmingly improbable .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "It does not automatically rule out every civilisation, because detectability depends on timing, energy use, signal type and the search’s coverage .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "A social-science review argues that more than half of known explanations deal with the intentions, behaviours or social evolution of extraterrestrial civilisations, even though those explanations are almost totally ignored by the social sciences .",
-   "modality": "disputed",
-   "markers": [
-    3
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "In practice it is a bookkeeping device: it multiplies factors for star formation, planets, life, intelligence, technology and the lifetime of detectable civilisations, and almost every factor is uncertain .",
-   "modality": "statement",
-   "markers": [
-    1
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "Popular treatments rightly note that the equation cannot resolve the paradox on its own; it organises the ignorance rather than measuring the answer .",
-   "modality": "statement",
-   "markers": [
-    1
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "The more rigorous version is a probabilistic budget: if the galaxy contains a huge number of opportunities, the expected number of detectable civilisations can still be small if any necessary step is rare, if civilisations are short-lived, or if their emissions are hard to recognise .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "Huge numbers do not by themselves imply contact; the product of the low-probability steps and the observability of the resulting civilisation matters more than the headline star count .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "Kepler and later transit surveys have moved exoplanets from speculation to thousands of confirmed worlds, including many small planets .",
-   "modality": "speculation",
-   "markers": [
-    5
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "Habitability depends on an atmosphere, water and chemistry, a stable climate, and long-term protection from sterilising radiation and impacts .",
-   "modality": "statement",
-   "markers": [
-    1
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "No confirmed biosignature of extraterrestrial life has been established .",
-   "modality": "reported_fact",
-   "markers": [
-    7
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "The astronomical question has become sharper, but the biological question remains the bottleneck: exoplanet statistics can tell us how many potential abodes exist, not how often biology arises or how often it becomes technological .",
-   "modality": "statement",
-   "markers": [
-    1,
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "The Great Filter is the idea that at least one step between prebiotic chemistry and a galaxy-spanning civilisation is extremely rare, or that technological civilisations are short-lived .",
-   "modality": "statement",
-   "markers": [
-    1
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "It holds that complex life requires an unusual combination of conditions—perhaps a large stabilising moon, plate tectonics, a magnetic field, a stable climate and protection from impacts—and that Earth’s situation may be exceptional .",
-   "modality": "speculation",
-   "markers": [
-    1
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "War, resource exhaustion and climate instability are often cited as ways a technological civilisation could be short-lived .",
-   "modality": "speculation",
-   "markers": [
-    1
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "The deep problem is the one-example problem: with only one known biosphere and one known technological species, we cannot estimate the probability of the critical steps from a statistically meaningful sample .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "The SETI Institute notes that even with conservative spacecraft speeds or colonisation pacing, spreading across the Milky Way would take tens of millions of years—far less than the galaxy’s billion-year history .",
-   "modality": "statement",
-   "markers": [
-    4
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "Interstellar travel may simply be prohibitively expensive; long-range colonisation may be unattractive even to advanced societies; and pioneer colonies may fail over successive generations .",
-   "modality": "speculation",
-   "markers": [
-    4
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "Both remain speculative, and neither explains galactic silence unless the sender is rare, short-lived or uninterested in further expansion .",
-   "modality": "speculation",
-   "markers": [
-    5
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "Both are constrained by direction, frequency, bandwidth, timing and sensitivity, so a null result rules out only the part of signal space that was actually surveyed .",
-   "modality": "statement",
-   "markers": [
-    5
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "Modern programmes such as Breakthrough Listen have widened radio coverage, but there is still no confirmed detection .",
-   "modality": "reported_fact",
-   "markers": [
-    7
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "The absence of evidence is a hard datum only within a search model; it is not a blanket exclusion of all extraterrestrial technology .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "A civilisation that harvests a large fraction of its star’s energy would necessarily re-radiate waste heat, producing an infrared excess; searches for Dyson-like megastructures have found no confirmed candidate .",
-   "modality": "reported_fact",
-   "markers": [
-    5
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "The Zoo hypothesis proposes that advanced civilisations know about us but deliberately avoid contact; the Prime Directive is a policy rule in fiction rather than an empirical theory .",
-   "modality": "speculation",
-   "markers": [
-    5
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "Simulation hypotheses suggest that the silence is a feature of a constructed reality, while “transcendental” explanations imagine that advanced intelligence has evolved beyond our comprehension or interest .",
-   "modality": "speculation",
-   "markers": [
-    1,
-    5
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "Many depend on unobserved intentions and are difficult to falsify, which does not make them false but does place them in a different evidential category from a radio survey or an infrared sky map .",
-   "modality": "statement",
-   "markers": [
-    3
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "Human history offers reasons to take such possibilities seriously, but it also offers reasons to mistrust confident predictions about alien motives .",
-   "modality": "inference",
-   "markers": [
-    3
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "A robust biosignature would show that life is not unique to Earth and would push the likely filter later, toward intelligence or technology; a confirmed technosignature would end the silence but would not by itself explain why other civilisations are absent .",
-   "modality": "inference",
-   "markers": [
-    7,
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "Deeper all-sky surveys, broader frequency coverage, longer monitoring and searches for waste heat or artefacts would tighten the observational limits .",
-   "modality": "reported_fact",
-   "markers": [
-    5
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "Even then, non-detection would remain model-dependent rather than a proof of loneliness .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/the-fermi-paradox-competing-explanations/",
-   "text": "Until those questions are constrained, the Fermi Paradox is less a puzzle with a known answer than a pressure test on every assumption we bring to the search .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "It supports a comparison, not a verdict: early rarity says one step before us—origins of life, complex cells or intelligence—is extraordinarily improbable ; late self-destruction says technological civilisations arise but do not remain detectable for long .",
-   "modality": "statement",
-   "markers": [
-    1,
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "Planetary abundance is now the best-constrained part of the chain; biological rarity and civilisation lifespan remain guesses built on a single known biosphere .",
-   "modality": "statement",
-   "markers": [
-    7,
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "The Milky Way alone holds hundreds of billions of stars , so the silence is a serious stress test of those assumptions.",
-   "modality": "statement",
-   "markers": [
-    8
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "This is the logic behind Rare Earth-style arguments, which stress unusual planetary conditions rather than a single improbable mutation .",
-   "modality": "statement",
-   "markers": [
-    1
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "War, resource exhaustion and climate instability are commonly cited pathways, but these are scenarios rather than observations .",
-   "modality": "statement",
-   "markers": [
-    1
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "A late filter also includes failure to expand or to leave detectable technosignatures .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "Exoplanet surveys show that planets are common, but they do not show that life is common .",
-   "modality": "statement",
-   "markers": [
-    5
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "No confirmed biosignature of extraterrestrial life has been established .",
-   "modality": "reported_fact",
-   "markers": [
-    7
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "The absence of detected technosignatures is a constraint only within the searches actually performed .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "A robust biosignature would move the filter later; a confirmed technosignature would show technological life is possible elsewhere but would not by itself explain the silence .",
-   "modality": "reported_fact",
-   "markers": [
-    7,
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "Without independent examples, there is no statistical way to estimate whether the improbable step is the origin of life, the evolution of complex cells, intelligence or technological civilisation .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "The Drake equation can organise those factors, but it cannot measure them; almost every term remains uncertain .",
-   "modality": "statement",
-   "markers": [
-    1
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "Naive probability arguments that multiply a huge star count by optimistic guesses are weak for the same reason: they hide the uncertainty in the lowest-probability factor and in the lifetime of detectable civilisations .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "Popular retellings often compress the paradox into an arithmetic mismatch between billions of stars and a silent sky , but the underlying problem has two broad forms: why Earth has not already been visited, and why there is no evidence of extraterrestrial intelligence at all .",
-   "modality": "statement",
-   "markers": [
-    2,
-    6
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "The silence is therefore a stress test on the model, not a direct measurement of the filter .",
-   "modality": "inference",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "A social-science review found that more than half of known explanations depend on the intentions or social evolution of extraterrestrial civilisations, even though those factors are rarely studied by social scientists .",
-   "modality": "reported_fact",
-   "markers": [
-    3
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "A filter at any of those points would leave other planets populated, or inhabited by microbes, without producing detectable technology .",
-   "modality": "statement",
-   "markers": [
-    1,
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "It argues that complex life may need an unusual combination of conditions—stable climate, plate tectonics, a protective magnetic field and shelter from sterilising impacts, among others .",
-   "modality": "disputed",
-   "markers": [
-    1
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "Exoplanet discoveries have weakened the claim that planetary systems themselves are rare .",
-   "modality": "statement",
-   "markers": [
-    5
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "A habitable-zone planet is a candidate site, not evidence of biology, and no confirmed extraterrestrial biosignature has been established .",
-   "modality": "reported_fact",
-   "markers": [
-    7
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "Each placement predicts a different kind of biosignature record, so treating \"early\" as a single location weakens the comparison .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "War, resource exhaustion and climate instability are the familiar examples, but they are risks rather than confirmed evolutionary laws .",
-   "modality": "reported_fact",
-   "markers": [
-    1
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "A late filter does not require every civilisation to destroy itself; it can also include a tendency to remain small, to avoid expansion or to produce signals our searches cannot recognise .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "The Fermi–Hart–Tipler argument sharpens this side of the debate by noting that even conservative colonisation timescales are short compared with galactic history .",
-   "modality": "statement",
-   "markers": [
-    4
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "Searches for radio, optical and waste-heat technosignatures have found no confirmed signal, but each search covers only part of the possible signal space .",
-   "modality": "reported_fact",
-   "markers": [
-    7,
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "A large energy-harvesting civilisation would re-radiate waste heat and produce an infrared excess; modest or deliberately quiet civilisations would not necessarily do so .",
-   "modality": "statement",
-   "markers": [
-    5
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "A robust biosignature would show that biology is not unique to Earth and would weaken the earliest filter; repeated biosignatures across many independent planets would push the filter later still .",
-   "modality": "statement",
-   "markers": [
-    7
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "A confirmed technosignature would show that technological life can arise elsewhere, but it would not explain why the rest of the galaxy is quiet .",
-   "modality": "reported_fact",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/is-the-great-filter-behind-us-or-ahead/",
-   "text": "Non-detection is evidence only relative to a model that predicted a detectable signal; it is not a blanket exclusion of all extraterrestrial technology .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": []
-  },
-  {
-   "page": "/seti-search-limits/",
-   "text": "Radio searches target narrowband artificial carriers; optical searches target brief, bright laser pulses; infrared searches look for waste heat from very large energy use .",
-   "modality": "statement",
-   "markers": [
-    1
-   ],
-   "refs": []
-  },
-  {
-   "page": "/seti-search-limits/",
-   "text": "A null result is evidence only relative to the survey model that predicted a detectable signal .",
-   "modality": "statement",
-   "markers": [
-    3
-   ],
-   "refs": []
-  },
-  {
-   "page": "/seti-search-limits/",
-   "text": "This matters because “SETI has found nothing” is often read as “no one is out there”, which the observations do not establish .",
-   "modality": "reported_fact",
    "markers": [
     10
    ],
    "refs": []
   },
   {
-   "page": "/seti-search-limits/",
-   "text": "The Fermi Paradox is a mismatch between expectation and evidence, not proof of absence, and it has two broad forms: why Earth has not been visited, and why there is no evidence of extraterrestrial intelligence at all .",
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The question is usually phrased as Enrico Fermi's supposed outburst — \"But where is everybody?\" — although the paradox has two distinct forms: why Earth has not been visited, and why there is no evidence for extraterrestrial intelligence at all .",
    "modality": "statement",
-   "markers": [
-    6
-   ],
-   "refs": []
-  },
-  {
-   "page": "/seti-search-limits/",
-   "text": "Radio SETI searches for narrowband artificial signals; optical SETI looks for brief, bright laser pulses .",
-   "modality": "statement",
-   "markers": [
-    1
-   ],
-   "refs": []
-  },
-  {
-   "page": "/seti-search-limits/",
-   "text": "Both are constrained by direction, frequency, bandwidth, timing and sensitivity, so a null result rules out only the part of signal space actually surveyed .",
-   "modality": "statement",
-   "markers": [
-    1
-   ],
-   "refs": []
-  },
-  {
-   "page": "/seti-search-limits/",
-   "text": "Modern radio programmes such as Breakthrough Listen have widened coverage, but there is still no confirmed detection .",
-   "modality": "reported_fact",
    "markers": [
     2
    ],
    "refs": []
   },
   {
-   "page": "/seti-search-limits/",
-   "text": "A civilisation using a different band, a wideband signal, an intermittent transmission or a beam not pointed at us would not be excluded by a survey that missed those conditions .",
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The honest answer is that nobody knows, and the paradox is best treated not as a puzzle with a hidden solution but as a diagnostic test of our assumptions .",
    "modality": "statement",
    "markers": [
-    1,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "In the summer of 1950, over lunch at Los Alamos, Fermi is remembered by his colleague Emil Konopinski as asking \"But where is everybody?\" after the conversation had drifted away from flying saucers and faster-than-light travel; Edward Teller and Herbert York were also present .",
+   "modality": "statement",
+   "markers": [
     3
    ],
    "refs": []
   },
   {
-   "page": "/seti-search-limits/",
-   "text": "They look for very short, bright pulses, which means a null result constrains lasers with particular pulse energies and repetition rates in the directions observed .",
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The argument did not reach print until a 1963 paper by Carl Sagan .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "It is the conjunction of that observation with a set of probabilistic and timescale claims about how common and how fast-spreading technological life should be .",
    "modality": "inference",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "Either civilisations are rare or absent (they die out, or they never arise); or they exist but are undetectable to us, whether through distance, limited search coverage, deliberate concealment or our own technological immaturity; or the underlying probabilities and expansion assumptions are simply wrong .",
+   "modality": "statement",
    "markers": [
     1
    ],
    "refs": []
   },
   {
-   "page": "/seti-search-limits/",
-   "text": "The same logic applies to coordinated signalling schemes: Seto (2019) examines a coordinated scheme across the galaxy and shows that what SETI experiments can detect depends on the assumed coordination and transmitter behaviour .",
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The paradox is not a proof that aliens do not exist — it marks the gap between expectation and observation .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "Its real function is as a probabilistic accounting framework in which the absence of evidence counts as a hard datum rather than a mere gap in data .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The galaxy contains hundreds of billions of stars, many of which host planets, and some are likely rocky worlds in regions where liquid water could survive .",
+   "modality": "inference",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "Studies of how astrophysical processes and orbital dynamics affect planets and their habitability suggest that many otherwise suitable worlds are sterilised or destabilised over time, which changes the effective number of long-lived niches .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "Candidates for a future filter include nuclear war, engineered pandemics, runaway climate instability and unaligned artificial intelligence; the last is now discussed explicitly in public treatments of the paradox .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "Radio SETI has been listening for more than sixty years .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The most persuasive critiques of the paradox therefore start by asking which parts of the observation space are actually empty and which have simply never been sampled properly .",
+   "modality": "inference",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "Searches for such excesses around nearby stars have found no confirmed candidates, which places limits on large-scale energy harvesting in our neighbourhood, though only under assumptions about how such structures would be built and operated .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The most sober version is detection incompetence: our instruments are young, our surveys are shallow, and we may simply not yet be looking at the right frequencies, timescales or signatures .",
    "modality": "statement",
    "markers": [
     5
@@ -838,45 +299,35 @@
    "refs": []
   },
   {
-   "page": "/seti-search-limits/",
-   "text": "A civilisation that harvests a large fraction of its star’s energy would necessarily re-radiate waste heat, producing an infrared excess; searches for Dyson-like megastructures have found no confirmed candidate .",
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "If advanced intelligence becomes post-biological or migrates to computational environments, it may leave no detectable footprint in ordinary space, or may deliberately go quiet as it approaches physical limits .",
    "modality": "reported_fact",
    "markers": [
-    1
+    5
    ],
    "refs": []
   },
   {
-   "page": "/seti-search-limits/",
-   "text": "Waste-heat limits are among the firmer constraints because they follow from thermodynamics, but they constrain very large energy use, not modest or deliberately hidden civilisations .",
-   "modality": "reported_fact",
-   "markers": [
-    1
-   ],
-   "refs": []
-  },
-  {
-   "page": "/seti-search-limits/",
-   "text": "The absence of a confirmed megastructure is therefore not evidence that no technological civilisation exists; it is evidence that no very large, very visible energy-harvesting structure has been identified in the searches so far .",
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The SETI Institute's summary of the paradox rests on a timescale argument: even conservative estimates of spacecraft speed and colonisation pacing would let an expanding civilisation spread across the Milky Way in tens of millions of years, a span that is minuscule compared with the galaxy's multi-billion-year history .",
    "modality": "inference",
    "markers": [
-    1,
-    3
+    1
    ],
    "refs": []
   },
   {
-   "page": "/seti-search-limits/",
-   "text": "A null result becomes evidence only relative to a model that predicted a detectable signal; it is not a blanket exclusion of all extraterrestrial technology .",
-   "modality": "statement",
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "Interstellar travel may be prohibitively expensive, making long-range colonisation unattractive even for advanced societies .",
+   "modality": "speculation",
    "markers": [
-    3
+    1
    ],
    "refs": []
   },
   {
-   "page": "/seti-search-limits/",
-   "text": "The search space has several independent dimensions: sky coverage, frequency or wavelength, sensitivity, bandwidth, polarisation, modulation, duty cycle and timing .",
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "Colonial expansion may fail to scale: pioneer populations sent outwards may not survive or reproduce, so expansion stalls after a few generations .",
    "modality": "statement",
    "markers": [
     1
@@ -884,40 +335,392 @@
    "refs": []
   },
   {
-   "page": "/seti-search-limits/",
-   "text": "A social-science review found that more than half of known explanations for the silence depend on the intentions or social evolution of extraterrestrial civilisations, even though those factors are rarely studied by social scientists .",
-   "modality": "reported_fact",
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "If the earliest civilisation to arrive effectively monopolises the accessible galaxy and prevents any rival from following, then the pattern we observe — one visible spacefaring species, us, and no others — can arise without any biological filter at all .",
+   "modality": "statement",
    "markers": [
     7
    ],
    "refs": []
   },
   {
-   "page": "/seti-search-limits/",
-   "text": "The limits would tighten through broader sky coverage, wider frequency coverage, longer monitoring and searches for waste heat or artefacts, not through one more narrow survey .",
-   "modality": "reported_fact",
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The most common popular move is: there are billions of stars and trillions of galaxies, so civilisations must be common .",
+   "modality": "statement",
    "markers": [
-    1,
-    3
+    12
    ],
    "refs": []
   },
   {
-   "page": "/seti-search-limits/",
-   "text": "A confirmed technosignature would end the silence but would not by itself explain why other civilisations are absent .",
-   "modality": "reported_fact",
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The productive response is to treat each assumption as a target for observation, which is what modern astrobiology and technosignature science attempt .",
+   "modality": "statement",
    "markers": [
-    3
+    9
    ],
    "refs": []
   },
   {
-   "page": "/seti-search-limits/",
-   "text": "The reasonable conclusion is therefore narrow: SETI has placed upper limits on some bright, artificial or waste-heat-emitting technologies in some directions and bands; it has not ruled out the galaxy, and it has not ruled out quiet, small, intermittent or unfamiliar civilisations .",
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The paradox is not resolved by counting stars; it is narrowed by measuring whether biospheres exist, whether atmospheres carry biosignature gases, and whether any signal survives into a detector .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "More than half of published explanations for the Fermi paradox turn on the intentions, behaviours or social evolution of extraterrestrial civilisations, yet the social sciences have largely ignored the problem .",
+   "modality": "reported_fact",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "And studies of astrophysical and dynamical hazards can identify worlds where habitability is durable rather than brief .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "The competing explanations are, at present, underdetermined by the data: they all fit a single observation — silence — and differ mainly in which unmeasured quantity they make small or invisible .",
+   "modality": "reported_fact",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-fermi-paradox-competing-explanations/",
+   "text": "Progress therefore depends on moving specific assumptions into the observable column, and on being explicit about the difference between an empirical constraint and a model-dependent story .",
    "modality": "inference",
    "markers": [
-    1,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "The Great Filter is not a single wall in space but a way of accounting for improbability: somewhere on the long path from lifeless chemistry to galaxy-spanning technology, at least one step must be so unlikely, or so self-destructive, that almost nothing gets through .",
+   "modality": "inference",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "If it is ahead, technological civilisations may arise often and then fail before becoming visible .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "A filter in the past is mildly reassuring; a filter in the future is a warning about the survival of our own civilisation .",
+   "modality": "inference",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "The Great Filter is whatever interrupts that sequence so severely that few or no species pass through .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "A review of Great Filter barriers treats these as separate stages precisely because lumping them together hides where the improbability is proposed to sit .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "Many published accounts note that the relevant data are sparse and that the argument often rests on assumptions rather than measurements .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "If life is common and intelligence arises readily, then the fact that we are here suggests the filter is still ahead rather than behind .",
+   "modality": "inference",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "A simulation of human survival factors can show which threats interact, but it cannot show that those threats are the universal filter .",
+   "modality": "statement",
+   "markers": [
     3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "The Great Filter hypothesis names any of these as the step that is overwhelmingly improbable .",
+   "modality": "speculation",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "A civilisation that develops powerful technology may destroy itself before becoming long-lived or detectable .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "Some popular treatments also suggest that societies may deliberately restrain risky innovation and choose survival over expansion, which would produce silence without extinction .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "If technological civilisations appear often but do not last, the galaxy can be quiet even though abiogenesis is common .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "If the filter lies ahead, the same silence suggests that technological societies do not reliably survive their own capabilities .",
+   "modality": "inference",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "The economist Robin Hanson’s formulation of the idea made this implication explicit: the more probable it seems that other life could reach humanity’s present stage, the bleaker humanity’s future chances become .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "A simulation of factors relevant to human survival illustrates one way to reason about interacting threats, but its results depend on the probabilities chosen and should not be read as a forecast .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "It may instead be distributed across several moderately improbable steps, or it may be a property of long-term technological behaviour rather than a one-off catastrophe .",
+   "modality": "speculation",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "Civilisations might persist while becoming undetectable, choosing not to expand, or reorganising into forms that leave no ordinary footprint .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "The Great Filter argument is compatible with humanity being unusual and with humanity being early; the evidence does not yet distinguish the two .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "Exoplanet research has established that planets are abundant, but that does not establish how often biology begins or how often it produces technology .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/is-the-great-filter-behind-us-or-still/",
+   "text": "On the risk side, better understanding of nuclear winter, climate tipping points, pandemic risks and advanced artificial intelligence would clarify which survival filters are plausible for a species like ours, though it would not prove that they operate universally .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/seti-limits/",
+   "text": "After more than sixty years of radio searching across thousands of target star systems, no signal has been confirmed .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/seti-limits/",
+   "text": "A survey covering roughly two trillion stars in other galaxies found no evidence either , and a major Breakthrough Listen campaign examined 1,327 telescope pointings .",
+   "modality": "inference",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/seti-limits/",
+   "text": "SETI searches for signals that do not match known natural sources .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/seti-limits/",
+   "text": "Signal remains the only unexplained anomaly in SETI history , but an unexplained anomaly is not a confirmed detection: it was not repeatable, and its origin remains unresolved.",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/seti-limits/",
+   "text": "A genuine detection would require independent confirmation and elimination of human interference and natural astrophysical explanations .",
+   "modality": "speculation",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/seti-limits/",
+   "text": "Radio SETI began in 1960, when Frank Drake pointed a radio telescope at a nearby star and listened for signs of intelligent life .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/seti-limits/",
+   "text": "Since then the field has expanded to thousands of star systems and six decades of observations without a confirmed detection .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/seti-limits/",
+   "text": "A major Breakthrough Listen survey used 1,327 telescope pointings, and a reanalysis presented at the Royal Astronomical Society's National Astronomy Meeting reported that earlier estimates understated the number of stars covered by roughly a factor of 21 .",
+   "modality": "inference",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/seti-limits/",
+   "text": "That is a real increase in coverage, but it is an estimate from survey geometry, not a series of individual star-by-star examinations .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/seti-limits/",
+   "text": "The broadest headline survey looked across roughly two trillion stars in other galaxies and found no evidence of alien technology .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/seti-limits/",
+   "text": "Meanwhile, higher-frequency observations with the Very Large Array are extending the search into parts of the spectrum that older programmes covered less thoroughly , and cosmic background radiation places physical noise limits on what some bands can achieve .",
+   "modality": "inference",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/seti-limits/",
+   "text": "Frequency coverage remains uneven: narrowband searches cannot exclude broadband beacons, and high-frequency searches are still expanding .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/seti-limits/",
+   "text": "Human interference is a further constraint: radio-frequency interference from our own satellite and terrestrial transmissions can mask weak signals and create false candidates, so search teams must verify and reject them .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/seti-limits/",
+   "text": "Radio remains the dominant SETI approach , but it is not the only one.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/seti-limits/",
+   "text": "Expanded high-frequency surveys and reanalyses of existing pointings are useful precisely because they shrink defined gaps rather than merely adding another null result.",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
    ],
    "refs": []
   }

@@ -2,22 +2,31 @@
  {
   "year": 1950,
   "date": "1950",
-  "text": "The story usually begins at Los Alamos in the summer of 1950, when Enrico Fermi asked “Where is everybody?” during a lunchtime conversation that had turned to flying saucers and faster-than-light travel .",
+  "text": "In the summer of 1950, over lunch at Los Alamos, Fermi is remembered by his colleague Emil Konopinski as asking \"But where is everybody?\" after the conversation had drifted away from flying saucers and faster-than-light travel; Edward Teller and Herbert York were also present .",
   "markers": [
-   2,
-   5
+   3
   ],
   "page": "/the-fermi-paradox-competing-explanations/",
-  "page_title": "If the Galaxy Is So Old, Why Is It Silent?"
+  "page_title": "If the Galaxy Is Full of Planets, Where Is Everybody?"
  },
  {
-  "year": 2019,
-  "date": "2019",
-  "text": "The same logic applies to coordinated signalling schemes: Seto (2019) examines a coordinated scheme across the galaxy and shows that what SETI experiments can detect depends on the assumed coordination and transmitter behaviour .",
+  "year": 1960,
+  "date": "1960",
+  "text": "Radio SETI began in 1960, when Frank Drake pointed a radio telescope at a nearby star and listened for signs of intelligent life .",
   "markers": [
-   5
+   1
   ],
-  "page": "/seti-search-limits/",
-  "page_title": "Has SETI Actually Ruled Out Anybody?"
+  "page": "/seti-limits/",
+  "page_title": "What Have SETI Searches Actually Ruled Out?"
+ },
+ {
+  "year": 1963,
+  "date": "1963",
+  "text": "The argument did not reach print until a 1963 paper by Carl Sagan .",
+  "markers": [
+   3
+  ],
+  "page": "/the-fermi-paradox-competing-explanations/",
+  "page_title": "If the Galaxy Is Full of Planets, Where Is Everybody?"
  }
 ]

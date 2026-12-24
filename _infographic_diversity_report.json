@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T01:29:28.100817Z",
+  "generated_at_utc": "2026-12-24T00:44:34.799007Z",
   "mode": "warn_only",
   "summary": {
     "pages_with_stage2_metadata": 3,
@@ -26,70 +26,70 @@
     },
     {
       "basename": "The_Fermi_Paradox_competing_explan_c8c6c8",
-      "title": "If the Galaxy Is So Old, Why Is It Silent?",
+      "title": "If the Galaxy Is Full of Planets, Where Is Everybody?",
       "infographic_count": 3,
       "templates": [
         "timeline_chain",
-        "comparison_columns",
-        "cards_grid"
-      ],
-      "roles": [
-        "chronology",
-        "comparison",
-        "summary"
-      ],
-      "titles": [
-        "The Great Filter Bottlenecks",
-        "Early vs Late Filter Scenarios",
-        "SETI Search Methodologies"
-      ],
-      "role_diversity_count": 3,
-      "max_title_similarity": 0.143,
-      "review_recommended": false,
-      "warning_reasons": []
-    },
-    {
-      "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7",
-      "title": "Is the Great Filter Behind Us or Ahead?",
-      "infographic_count": 3,
-      "templates": [
-        "timeline_history",
-        "fact_box_sidebar",
-        "tug_of_war"
+        "cards_grid",
+        "fact_box_sidebar"
       ],
       "roles": [
         "chronology",
         "summary",
+        "summary"
+      ],
+      "titles": [
+        "The Drake Equation Framework",
+        "The Great Filter Scenarios",
+        "Fermi Paradox Search Methods"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_survival_bottleneck_64a236",
+      "title": "Is the Great Filter Behind Us or Still Ahead?",
+      "infographic_count": 3,
+      "templates": [
+        "process_chevrons",
+        "comparison_columns",
+        "tug_of_war"
+      ],
+      "roles": [
+        "process",
+        "comparison",
         "other"
       ],
       "titles": [
-        "Early Filter Biological Bottlenecks",
-        "Great Filter Placement Debate",
-        "Late Filter Risk Scenarios"
+        "Stages of the Great Filter",
+        "Filter Location Implications",
+        "Post Technology Survival Risks"
       ],
       "role_diversity_count": 2,
-      "max_title_similarity": 0.143,
+      "max_title_similarity": 0.2,
       "review_recommended": false,
       "warning_reasons": []
     },
     {
       "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51",
-      "title": "Has SETI Actually Ruled Out Anybody?",
+      "title": "What Have SETI Searches Actually Ruled Out?",
       "infographic_count": 3,
       "templates": [
-        "prism",
-        "versus",
-        "process_chevrons"
+        "timeline_history",
+        "grid_stats",
+        "versus"
       ],
       "roles": [
-        "taxonomy",
-        "comparison",
-        "process"
+        "chronology",
+        "data",
+        "comparison"
       ],
       "titles": [
-        "SETI Signal Detection Methods",
-        "Fermi Paradox Interpretations",
-        "Tightening SETI Search Limits"
+        "SETI Search Parameter Constraints",
+        "Scale of Radio SETI Surveys",
+        "Radio vs Optical Technosignatures"
       ],
       "role_diversity_count": 3,
       "max_title_similarity": 0.143,

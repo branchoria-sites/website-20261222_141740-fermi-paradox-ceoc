@@ -1,9 +1,9 @@
-title: 'Fermi Paradox'
-short_title: 'Fermi Paradox'
-brand_name: 'Fermi Paradox'
+title: 'Cosmic Silence'
+short_title: 'Cosmic Silence'
+brand_name: 'Cosmic Silence'
 brand_domain: 'branchoria.com'
-description: 'Practical guides on Fermi Paradox, organized for fast browsing and comparison.'
-tagline: 'Why the galaxy seems empty, and how much searches can actually rule out.'
+description: 'Practical guides on Cosmic Silence, organized for fast browsing and comparison.'
+tagline: 'Why the galaxy seems empty, and what our searches can really prove.'
 encoding: utf-8
 lang: 'en'
 locale: 'en'
@@ -47,7 +47,7 @@ homepage_copy_policy: 'polished'
 home_layout_mode: 'vertical'
 auto_home_layout_mode: 'cluster'
 hierarchy_viz_mode: 'tree-diagram'
-ui_bundle_version: 'build-1797989344'
+ui_bundle_version: 'build-1798073061'
 google_site_verification: ''
 phoenix_network_hub_url: ''
 phoenix_network_hub_label: ''
@@ -63,7 +63,7 @@ defaults:
       path: ""
     values:
       layout: default
-      image: '/assets/images/social-preview-social-80be248d8c.jpg'
+      image: '/assets/images/social-preview-social-3464984229.jpg'
 ui_strings:
   home: Home
   overview: Overview

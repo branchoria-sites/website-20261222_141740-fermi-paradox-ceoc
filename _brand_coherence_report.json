@@ -1,18 +1,18 @@
 {
  "brand_config_error": "",
- "brand_name": "Fermi Paradox",
+ "brand_name": "Cosmic Silence",
  "brand_tokens_searched": [
-  "fermi",
-  "paradox"
+  "cosmic",
+  "silence"
  ],
- "full_phrase_match_count": 5,
- "generated_at": "2026-12-23T01:29:28",
- "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...xplanations/' | relative_url }}\" title=\"fermi paradox\"> <div class=\"ct-node-thumb\">...\"; pages/The_Fermi_Paradox_competing_explan_c8c6c8.md: \"...ive_url }}\" alt=\"overview image for the fermi paradox competing explanations and obser\" width...\"; pages/The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7.md: \"...n class=\"article-branch-link-short\">the fermi paradox competing explanations and obser</span>...\"; pages/The_Fermi_Paradox_competing_explan_c8c6c8_index.md: \"## explore topics in the fermi paradox competing explanations and obser the f...\"; pages/The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51.md: \"...n class=\"article-branch-link-short\">the fermi paradox competing explanations and obser</span>...\"",
+ "full_phrase_match_count": 2,
+ "generated_at": "2026-12-24T00:44:34",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...xplanations/' | relative_url }}\" title=\"cosmic silence\"> <div class=\"ct-node-thumb\">...\"; pages/The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_survival_bottleneck_64a236.md: \"...pan></span></span>. that claim explains cosmic silence, but it leaves the crucial question ope...\"",
  "page_sources_scanned": 5,
  "page_sources_unread": 0,
  "page_sources_unread_paths": [],
  "schema_version": 2,
- "token_match_count": 0,
+ "token_match_count": 2,
  "verdict": "coherent",
  "warning": false
 }

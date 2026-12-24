@@ -23,8 +23,8 @@
       "0": 1,
       "1": 2
     },
-    "p90_card_title_length": 17,
-    "p90_page_title_length": 42,
+    "p90_card_title_length": 14,
+    "p90_page_title_length": 53,
     "root_density_tier": "sparse",
     "top_branch_density_counts": {
       "sparse": 1,
@@ -33,11 +33,11 @@
       "very-dense": 0
     },
     "long_card_title_branch_count": 0,
-    "p90_title_length": 17,
+    "p90_title_length": 14,
     "long_title_branch_count": 0,
     "single_root_tree": true,
     "topic_labels": [
-      "If the Galaxy Is So Old, Why Is It Silent?"
+      "If the Galaxy Is Full of Planets, Where Is Everybody?"
     ]
   },
   "selected": {

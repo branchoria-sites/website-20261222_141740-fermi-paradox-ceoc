@@ -2,51 +2,51 @@
  "nodes": [
   {
    "id": "/the-fermi-paradox-competing-explanations/",
-   "label": "If the Galaxy Is So Old, Why Is It Silent?",
+   "label": "If the Galaxy Is Full of Planets, Where Is Everybody?",
    "kind": "page",
-   "words": 1683
+   "words": 1942
   },
   {
-   "id": "/is-the-great-filter-behind-us-or-ahead/",
-   "label": "Is the Great Filter Behind Us or Ahead?",
+   "id": "/is-the-great-filter-behind-us-or-still/",
+   "label": "Is the Great Filter Behind Us or Still Ahead?",
    "kind": "page",
-   "words": 1342
+   "words": 1338
   },
   {
-   "id": "/seti-search-limits/",
-   "label": "Has SETI Actually Ruled Out Anybody?",
+   "id": "/seti-limits/",
+   "label": "What Have SETI Searches Actually Ruled Out?",
    "kind": "page",
-   "words": 944
+   "words": 1185
   }
  ],
  "edges": [
   {
    "source": "/the-fermi-paradox-competing-explanations/",
-   "target": "/is-the-great-filter-behind-us-or-ahead/",
+   "target": "/is-the-great-filter-behind-us-or-still/",
    "kind": "links_to"
   },
   {
    "source": "/the-fermi-paradox-competing-explanations/",
-   "target": "/seti-search-limits/",
+   "target": "/seti-limits/",
    "kind": "links_to"
   },
   {
-   "source": "/is-the-great-filter-behind-us-or-ahead/",
-   "target": "/seti-search-limits/",
+   "source": "/is-the-great-filter-behind-us-or-still/",
+   "target": "/seti-limits/",
    "kind": "links_to"
   },
   {
-   "source": "/is-the-great-filter-behind-us-or-ahead/",
+   "source": "/is-the-great-filter-behind-us-or-still/",
    "target": "/the-fermi-paradox-competing-explanations/",
    "kind": "links_to"
   },
   {
-   "source": "/seti-search-limits/",
-   "target": "/is-the-great-filter-behind-us-or-ahead/",
+   "source": "/seti-limits/",
+   "target": "/is-the-great-filter-behind-us-or-still/",
    "kind": "links_to"
   },
   {
-   "source": "/seti-search-limits/",
+   "source": "/seti-limits/",
    "target": "/the-fermi-paradox-competing-explanations/",
    "kind": "links_to"
   }

@@ -1,9 +1,9 @@
 ---
 layout: default
-title: "About Fermi Paradox"
+title: "About Cosmic Silence"
 permalink: /about/
-description: "What Fermi Paradox covers and how its content is produced."
-last_modified_at: "2026-12-23 01:29:05"
+description: "What Cosmic Silence covers and how its content is produced."
+last_modified_at: "2026-12-24 00:44:21"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -16,9 +16,9 @@ toc_items:
     text: "Updates"
     id: "updates"
 ---
-Fermi Paradox is an independently published reference site.
+Cosmic Silence is an independently published reference site.
 
-Practical guides on Fermi Paradox, organized for fast browsing and comparison.
+Practical guides on Cosmic Silence, organized for fast browsing and comparison.
 
 ## How content is produced
 

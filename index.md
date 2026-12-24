@@ -1,11 +1,11 @@
 ---
 layout: default
-title: "If the Galaxy Is So Old, Why Is It Silent?"
-page_heading_title: "If the Galaxy Is So Old, Why Is It Silent?"
-heading_title: "If the Galaxy Is So Old, Why Is It Silent?"
+title: "If the Galaxy Is Full of Planets, Where Is Everybody?"
+page_heading_title: "If the Galaxy Is Full of Planets, Where Is Everybody?"
+heading_title: "If the Galaxy Is Full of Planets, Where Is Everybody?"
 permalink: /
 home: true
-last_modified_at: "2026-12-23 01:29:06"
+last_modified_at: "2026-12-24 00:44:22"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -368,19 +368,19 @@ ui_strings:
   germany_state_map_fallback_summary: Open this German state file from the map.
 interactive_map: false
 header:
-  og_image: /assets/images/social-preview-social-80be248d8c.jpg
-  preview_image: /assets/images/social-preview-social-80be248d8c.jpg
-image: /assets/images/social-preview-social-80be248d8c.jpg
-site_image_description: A large radio telescope dish aimed at a star-filled night sky above a dark desert horizon.
-social_image_alt: Preview card for "If the Galaxy Is So Old, Why Is It Silent?", with the article title in Fermi Paradox branding.
+  og_image: /assets/images/social-preview-social-3464984229.jpg
+  preview_image: /assets/images/social-preview-social-3464984229.jpg
+image: /assets/images/social-preview-social-3464984229.jpg
+site_image_description: A large radio telescope dish pointed at a star-filled night sky above a flat desert horizon, with a faint glow on the horizon.
+social_image_alt: Preview card for "If the Galaxy Is Full of Planets, Where Is Everybody?", with the article title in Cosmic Silence branding.
 social_card_layout: image
 ---
 
 <section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--branch-explorer" data-home-public-intro>
 <div class="home-structure-intro-copy">
 <p class="home-structure-intro-kicker">Topic guide</p>
-<h1 class="home-structure-intro-title">If the Galaxy Is So Old, Why Is It Silent?</h1>
-<p class="home-structure-intro-summary">A practical guide to If the Galaxy Is So Old, Why Is It Silent?, from the main overview to focused routes through the topic.</p>
+<h1 class="home-structure-intro-title">If the Galaxy Is Full of Planets, Where Is Everybody?</h1>
+<p class="home-structure-intro-summary">A practical guide to If the Galaxy Is Full of Planets, Where Is Everybody?, from the main overview to focused routes through the topic.</p>
 <div class="home-structure-actions" aria-label="Homepage starting points">
 <a class="home-structure-action home-structure-action-primary" href="{{ '/the-fermi-paradox-competing-explanations/' | relative_url }}">Start here</a>
 <a class="home-structure-action home-structure-action-secondary" href="#browse-reports">Browse or search</a>
@@ -388,8 +388,8 @@ social_card_layout: image
 </div>
 <nav class="home-structure-start-links" aria-label="Recommended starts">
 <span class="home-structure-start-label">Recommended starts</span>
-<a class="home-structure-start-link" href="{{ 'is-the-great-filter-behind-us-or-ahead/' | relative_url }}"><span>Great Filter</span><small>1 page</small></a>
-<a class="home-structure-start-link" href="{{ 'seti-search-limits/' | relative_url }}"><span>SETI Search Limits</span><small>1 page</small></a>
+<a class="home-structure-start-link" href="{{ 'is-the-great-filter-behind-us-or-still/' | relative_url }}"><span>Great Filter</span><small>1 page</small></a>
+<a class="home-structure-start-link" href="{{ 'seti-limits/' | relative_url }}"><span>SETI Limits</span><small>1 page</small></a>
 </nav>
 <dl class="home-structure-stats">
 <div class="home-structure-stat">
@@ -422,39 +422,39 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer home-vertical-toggle-spacer-locked" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-root" data-depth="1" data-level="1" data-node-id="node-the-fermi-paradox-competing-explan-c8c6c8" data-node-kind="root" data-semantic-level="root">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'the-fermi-paradox-competing-explanations/' | relative_url }}" title="Fermi Paradox">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'the-fermi-paradox-competing-explanations/' | relative_url }}" title="Cosmic Silence">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/The_Fermi_Paradox_competing_explan_c8c6c8-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
-<span class="ct-node-label">Fermi Paradox</span>
-<span class="ct-node-title-full">If the Galaxy Is So Old, Why Is It Silent?</span>
-<span class="ct-node-summary">The Fermi Paradox is not a single argument but a family of inferences from a striking mismatch: the Milky Way is old, huge and apparently rich in planets, yet we have no confirmed evidence of another technological civilisation.</span>
+<span class="ct-node-label">Cosmic Silence</span>
+<span class="ct-node-title-full">If the Galaxy Is Full of Planets, Where Is Everybody?</span>
+<span class="ct-node-summary">The Fermi paradox is the mismatch between two expectations: a galaxy of hundreds of billions of stars, many of them hosting planets, appears to offer abundant opportunity for technological life, yet decades of searching have produced no confirmed sign of anyone else.</span>
 </span>
 </a>
 <span class="ct-node-badge" title="3 pages" aria-label="3 pages">3 pages</span>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'the-fermi-paradox-competing-explanations/' | relative_url }}" title="Fermi Paradox" aria-label="Browse the topic hub for Fermi Paradox">Browse the topic hub for Fermi Paradox</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'the-fermi-paradox-competing-explanations/' | relative_url }}" title="Cosmic Silence" aria-label="Browse the topic hub for Cosmic Silence">Browse the topic hub for Cosmic Silence</a>
 </div>
 </div>
 </div>
 <div class="home-vertical-children" id="home-vertical-children-node-the-fermi-paradox-competing-explan-c8c6c8">
-<div class="home-vertical-node is-collapsed" data-depth="2" data-level="2" data-node-id="node-the-fermi-paradox-competing-explan-c8c6c8-great-filter-placement-0fefa7" data-semantic-level="l1">
+<div class="home-vertical-node is-collapsed" data-depth="2" data-level="2" data-node-id="node-the-fermi-paradox-competing-explan-c8c6c8-great-filter-survival-bottleneck-64a236" data-semantic-level="l1">
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
-<div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-the-fermi-paradox-competing-explan-c8c6c8-great-filter-placement-0fefa7" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'is-the-great-filter-behind-us-or-ahead/' | relative_url }}" title="Is the Great Filter Behind Us or Ahead? | Fermi Paradox">
+<div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-the-fermi-paradox-competing-explan-c8c6c8-great-filter-survival-bottleneck-64a236" data-node-kind="branch" data-semantic-level="l1">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'is-the-great-filter-behind-us-or-still/' | relative_url }}" title="Is the Great Filter Behind Us or Still Ahead? | Cosmic Silence">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_survival_bottleneck_64a236-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Great Filter</span>
-<span class="ct-node-title-full">Is the Great Filter Behind Us or Ahead?</span>
-<span class="ct-node-summary">The silence may mean life rarely reaches technology, or that technological societies rarely survive long enough to be seen.</span>
+<span class="ct-node-title-full">Is the Great Filter Behind Us or Still Ahead?</span>
+<span class="ct-node-summary">The Great Filter asks whether the hard step is behind us or still ahead, and that answer changes what cosmic silence means.</span>
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'is-the-great-filter-behind-us-or-ahead/' | relative_url }}" title="Is the Great Filter Behind Us or Ahead? | Fermi Paradox" aria-label="Browse the topic hub for Great Filter">Browse the topic hub for Great Filter</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'is-the-great-filter-behind-us-or-still/' | relative_url }}" title="Is the Great Filter Behind Us or Still Ahead? | Cosmic Silence" aria-label="Browse the topic hub for Great Filter">Browse the topic hub for Great Filter</a>
 </div>
 </div>
 </div>
@@ -463,18 +463,18 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-the-fermi-paradox-competing-explan-c8c6c8-seti-search-completeness-5a2e51" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'seti-search-limits/' | relative_url }}" title="Has SETI Actually Ruled Out Anybody? | Fermi Paradox">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'seti-limits/' | relative_url }}" title="What Have SETI Searches Actually Ruled Out? | Cosmic Silence">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
-<span class="ct-node-label">SETI Search Limits</span>
-<span class="ct-node-title-full">Has SETI Actually Ruled Out Anybody?</span>
-<span class="ct-node-summary">Radio, optical and waste-heat searches have excluded only specific slices of possible signals, not all extraterrestrial technology.</span>
+<span class="ct-node-label">SETI Limits</span>
+<span class="ct-node-title-full">What Have SETI Searches Actually Ruled Out?</span>
+<span class="ct-node-summary">Radio, optical and technosignature searches have ruled out only specific kinds of signals, so the silence is less complete than it sounds.</span>
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'seti-search-limits/' | relative_url }}" title="Has SETI Actually Ruled Out Anybody? | Fermi Paradox" aria-label="Browse the topic hub for SETI Search Limits">Browse the topic hub for SETI Search Limits</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'seti-limits/' | relative_url }}" title="What Have SETI Searches Actually Ruled Out? | Cosmic Silence" aria-label="Browse the topic hub for SETI Limits">Browse the topic hub for SETI Limits</a>
 </div>
 </div>
 </div>
@@ -482,7 +482,7 @@ social_card_layout: image
 </div>
 </div>
 </div>
-<script type="application/json" data-home-vertical-data>{"mode": "tree-diagram", "nodes": [{"id": "node-the-fermi-paradox-competing-explan-c8c6c8", "kind": "root", "depth": 0, "level": 1, "basename": "The_Fermi_Paradox_competing_explan_c8c6c8", "label": "Fermi Paradox", "display_label": "Fermi Paradox", "full_label": "Fermi Paradox", "catchy_title": "If the Galaxy Is So Old, Why Is It Silent?", "url": "{{ 'the-fermi-paradox-competing-explanations/' | relative_url }}", "parent_id": "", "count": 3, "semantic_level": "root", "child_total": 2, "level_label": "Overview", "summary": "The Fermi Paradox is not a single argument but a family of inferences from a striking mismatch: the Milky Way is old, huge and apparently rich in planets, yet we have no confirmed evidence of another technological civilisation.", "image": "{{ 'assets/images/The_Fermi_Paradox_competing_explan_c8c6c8-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Fermi Paradox"}, {"id": "node-the-fermi-paradox-competing-explan-c8c6c8-great-filter-placement-0fefa7", "kind": "branch", "depth": 1, "level": 2, "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7", "label": "Great Filter", "display_label": "Great Filter", "full_label": "Is the Great Filter Behind Us or Ahead? | Fermi Paradox", "catchy_title": "Is the Great Filter Behind Us or Ahead?", "url": "{{ 'is-the-great-filter-behind-us-or-ahead/' | relative_url }}", "parent_id": "node-the-fermi-paradox-competing-explan-c8c6c8", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 0, "summary": "The silence may mean life rarely reaches technology, or that technological societies rarely survive long enough to be seen.", "image": "{{ 'assets/images/The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Great Filter"}, {"id": "node-the-fermi-paradox-competing-explan-c8c6c8-seti-search-completeness-5a2e51", "kind": "branch", "depth": 1, "level": 2, "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51", "label": "SETI Search Limits", "display_label": "SETI Search Limits", "full_label": "Has SETI Actually Ruled Out Anybody? | Fermi Paradox", "catchy_title": "Has SETI Actually Ruled Out Anybody?", "url": "{{ 'seti-search-limits/' | relative_url }}", "parent_id": "node-the-fermi-paradox-competing-explan-c8c6c8", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 1, "summary": "Radio, optical and waste-heat searches have excluded only specific slices of possible signals, not all extraterrestrial technology.", "image": "{{ 'assets/images/The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for SETI Search Limits"}]}</script>
+<script type="application/json" data-home-vertical-data>{"mode": "tree-diagram", "nodes": [{"id": "node-the-fermi-paradox-competing-explan-c8c6c8", "kind": "root", "depth": 0, "level": 1, "basename": "The_Fermi_Paradox_competing_explan_c8c6c8", "label": "Cosmic Silence", "display_label": "Cosmic Silence", "full_label": "Cosmic Silence", "catchy_title": "If the Galaxy Is Full of Planets, Where Is Everybody?", "url": "{{ 'the-fermi-paradox-competing-explanations/' | relative_url }}", "parent_id": "", "count": 3, "semantic_level": "root", "child_total": 2, "level_label": "Overview", "summary": "The Fermi paradox is the mismatch between two expectations: a galaxy of hundreds of billions of stars, many of them hosting planets, appears to offer abundant opportunity for technological life, yet decades of searching have produced no", "image": "{{ 'assets/images/The_Fermi_Paradox_competing_explan_c8c6c8-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Cosmic Silence"}, {"id": "node-the-fermi-paradox-competing-explan-c8c6c8-great-filter-survival-bottleneck-64a236", "kind": "branch", "depth": 1, "level": 2, "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_survival_bottleneck_64a236", "label": "Great Filter", "display_label": "Great Filter", "full_label": "Is the Great Filter Behind Us or Still Ahead? | Cosmic Silence", "catchy_title": "Is the Great Filter Behind Us or Still Ahead?", "url": "{{ 'is-the-great-filter-behind-us-or-still/' | relative_url }}", "parent_id": "node-the-fermi-paradox-competing-explan-c8c6c8", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 0, "summary": "The Great Filter asks whether the hard step is behind us or still ahead, and that answer changes what cosmic silence means.", "image": "{{ 'assets/images/The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_survival_bottleneck_64a236-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Great Filter"}, {"id": "node-the-fermi-paradox-competing-explan-c8c6c8-seti-search-completeness-5a2e51", "kind": "branch", "depth": 1, "level": 2, "basename": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51", "label": "SETI Limits", "display_label": "SETI Limits", "full_label": "What Have SETI Searches Actually Ruled Out? | Cosmic Silence", "catchy_title": "What Have SETI Searches Actually Ruled Out?", "url": "{{ 'seti-limits/' | relative_url }}", "parent_id": "node-the-fermi-paradox-competing-explan-c8c6c8", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 1, "summary": "Radio, optical and technosignature searches have ruled out only specific kinds of signals, so the silence is less complete than it sounds.", "image": "{{ 'assets/images/The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for SETI Limits"}]}</script>
 </section>
 </section>
 <div class="home-adaptive-utility home-adaptive-utility--full">

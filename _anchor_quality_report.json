@@ -1,19 +1,12 @@
 {
   "schema_version": 1,
-  "links_scanned": 32,
+  "links_scanned": 31,
   "unreadable_destination_total": 8,
   "links": [
     {
       "page": "The_Fermi_Paradox_competing_explan_c8c6c8.md",
-      "anchor": "https://stemplaylab.substack.com/p/the-fermi-paradox-9-leading",
-      "target": "https://stemplaylab.substack.com/p/the-fermi-paradox-9-leading",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8.md",
-      "anchor": "https://arquivo.pt/wayback/20250303153729id\\_/https://www.britannica.com/science/Fermi-paradox",
-      "target": "https://arquivo.pt/wayback/20250303153729id_/https://www.britannica.com/science/Fermi-paradox",
+      "anchor": "https://www.seti.org/research/seti-101/fermi-paradox/",
+      "target": "https://www.seti.org/research/seti-101/fermi-paradox/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -26,15 +19,8 @@
     },
     {
       "page": "The_Fermi_Paradox_competing_explan_c8c6c8.md",
-      "anchor": "https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/social-science-perspective-on-the-fermi-paradox/449E3C7859EEB602974F25B3E1481E03",
-      "target": "https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/social-science-perspective-on-the-fermi-paradox/449E3C7859EEB602974F25B3E1481E03",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8.md",
-      "anchor": "https://www.seti.org/research/seti-101/fermi-paradox/",
-      "target": "https://www.seti.org/research/seti-101/fermi-paradox/",
+      "anchor": "https://arquivo.pt/wayback/20250303153729id\\_/https://www.britannica.com/science/Fermi-paradox",
+      "target": "https://arquivo.pt/wayback/20250303153729id_/https://www.britannica.com/science/Fermi-paradox",
       "generic": false,
       "probable_mismatch": false
     },
@@ -47,8 +33,50 @@
     },
     {
       "page": "The_Fermi_Paradox_competing_explan_c8c6c8.md",
-      "anchor": "https://discoverwildscience.com/the-fermi-paradox-explained-why-havent-we-found-aliens-yet-4-341518/",
-      "target": "https://discoverwildscience.com/the-fermi-paradox-explained-why-havent-we-found-aliens-yet-4-341518/",
+      "anchor": "https://centralconcepts.org/en/concepts/fermi-paradox/",
+      "target": "https://centralconcepts.org/en/concepts/fermi-paradox/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Fermi_Paradox_competing_explan_c8c6c8.md",
+      "anchor": "https://www.cambridge.org/engage/coe/article-details/6a49fb31d1922e37d51c3765",
+      "target": "https://www.cambridge.org/engage/coe/article-details/6a49fb31d1922e37d51c3765",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Fermi_Paradox_competing_explan_c8c6c8.md",
+      "anchor": "https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/social-science-perspective-on-the-fermi-paradox/449E3C7859EEB602974F25B3E1481E03",
+      "target": "https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/social-science-perspective-on-the-fermi-paradox/449E3C7859EEB602974F25B3E1481E03",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Fermi_Paradox_competing_explan_c8c6c8.md",
+      "anchor": "https://arxiv.org/pdf/1803.08425",
+      "target": "https://arxiv.org/pdf/1803.08425",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Fermi_Paradox_competing_explan_c8c6c8.md",
+      "anchor": "https://arxiv.org/pdf/2206.06967",
+      "target": "https://arxiv.org/pdf/2206.06967",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Fermi_Paradox_competing_explan_c8c6c8.md",
+      "anchor": "https://theconversation.com/topics/fermi-paradox-35915",
+      "target": "https://theconversation.com/topics/fermi-paradox-35915",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Fermi_Paradox_competing_explan_c8c6c8.md",
+      "anchor": "https://www.sciencenewstoday.org/what-is-the-fermi-paradox-if-life-is-everywhere-where-is-everybody",
+      "target": "https://www.sciencenewstoday.org/what-is-the-fermi-paradox-if-life-is-everywhere-where-is-everybody",
       "generic": false,
       "probable_mismatch": false
     },
@@ -68,179 +96,135 @@
     },
     {
       "page": "The_Fermi_Paradox_competing_explan_c8c6c8.md",
-      "anchor": "https://centralconcepts.org/en/concepts/fermi-paradox/",
-      "target": "https://centralconcepts.org/en/concepts/fermi-paradox/",
+      "anchor": "https://link.springer.com/chapter/10.1007/978-3-642-13196-7\\_17",
+      "target": "https://link.springer.com/chapter/10.1007/978-3-642-13196-7_17",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7.md",
+      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_survival_bottleneck_64a236.md",
       "anchor": "The Fermi Paradox",
       "target": "/the-fermi-paradox-competing-explanations/",
       "generic": false,
       "probable_mismatch": true
     },
     {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7.md",
-      "anchor": "https://stemplaylab.substack.com/p/the-fermi-paradox-9-leading",
-      "target": "https://stemplaylab.substack.com/p/the-fermi-paradox-9-leading",
+      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_survival_bottleneck_64a236.md",
+      "anchor": "https://www.ijsr.net/getabstract.php?paperid=SR26831173205",
+      "target": "https://www.ijsr.net/getabstract.php?paperid=SR26831173205",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7.md",
-      "anchor": "https://arquivo.pt/wayback/20250303153729id\\_/https://www.britannica.com/science/fermi-paradox",
-      "target": "https://arquivo.pt/wayback/20250303153729id_/https://www.britannica.com/science/fermi-paradox",
+      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_survival_bottleneck_64a236.md",
+      "anchor": "https://www.ibtimes.co.uk/great-filter-theory-universe-silence-1806105",
+      "target": "https://www.ibtimes.co.uk/great-filter-theory-universe-silence-1806105",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7.md",
-      "anchor": "https://www.britannica.com/science/fermi-paradox",
-      "target": "https://www.britannica.com/science/fermi-paradox",
+      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_survival_bottleneck_64a236.md",
+      "anchor": "https://www.opastpublishers.com/open-access-articles/avoiding-the-great-filter-a-simulation-of-important-factors-for-human-survival.pdf",
+      "target": "https://www.opastpublishers.com/open-access-articles/avoiding-the-great-filter-a-simulation-of-important-factors-for-human-survival.pdf",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7.md",
-      "anchor": "https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/social-science-perspective-on-the-fermi-paradox/449E3C7859EEB602974F25B3E1481E03",
-      "target": "https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/social-science-perspective-on-the-fermi-paradox/449E3C7859EEB602974F25B3E1481E03",
+      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_survival_bottleneck_64a236.md",
+      "anchor": "https://www.astronomy.com/science/the-great-filter-a-possible-solution-to-the-fermi-paradox/",
+      "target": "https://www.astronomy.com/science/the-great-filter-a-possible-solution-to-the-fermi-paradox/",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7.md",
-      "anchor": "https://www.seti.org/research/seti-101/fermi-paradox/",
-      "target": "https://www.seti.org/research/seti-101/fermi-paradox/",
+      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_survival_bottleneck_64a236.md",
+      "anchor": "https://www.psychologytoday.com/us/blog/pop-culture-mental-health/202412/the-great-filter-and-the-fermi-paradox",
+      "target": "https://www.psychologytoday.com/us/blog/pop-culture-mental-health/202412/the-great-filter-and-the-fermi-paradox",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7.md",
-      "anchor": "https://en.wikipedia.org/wiki/Fermi\\_paradox",
-      "target": "https://en.wikipedia.org/wiki/Fermi_paradox",
+      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_survival_bottleneck_64a236.md",
+      "anchor": "https://earthsky.org/space/avoiding-the-great-filter-earth-alien-civilizations/",
+      "target": "https://earthsky.org/space/avoiding-the-great-filter-earth-alien-civilizations/",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7.md",
-      "anchor": "https://discoverwildscience.com/the-fermi-paradox-explained-why-havent-we-found-aliens-yet-4-341518/",
-      "target": "https://discoverwildscience.com/the-fermi-paradox-explained-why-havent-we-found-aliens-yet-4-341518/",
+      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_survival_bottleneck_64a236.md",
+      "anchor": "https://en.wikipedia.org/wiki/Great\\_Filter",
+      "target": "https://en.wikipedia.org/wiki/Great_Filter",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7.md",
-      "anchor": "https://sentinelmission.org/blog/what-is-the-fermi-paradox/",
-      "target": "https://sentinelmission.org/blog/what-is-the-fermi-paradox/",
+      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_survival_bottleneck_64a236.md",
+      "anchor": "https://www.taylorfrancis.com/chapters/mono/10.1201/9781003255499-2/general-theory-survival-analysis-avishek-nag",
+      "target": "https://www.taylorfrancis.com/chapters/mono/10.1201/9781003255499-2/general-theory-survival-analysis-avishek-nag",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7.md",
-      "anchor": "https://stellarnomads.com/fermi-paradox/",
-      "target": "https://stellarnomads.com/fermi-paradox/",
+      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_survival_bottleneck_64a236.md",
+      "anchor": "https://www.jstor.org/stable/3957224?origin=crossref",
+      "target": "https://www.jstor.org/stable/3957224?origin=crossref",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_placement_0fefa7.md",
-      "anchor": "https://centralconcepts.org/en/concepts/fermi-paradox/",
-      "target": "https://centralconcepts.org/en/concepts/fermi-paradox/",
+      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_survival_bottleneck_64a236.md",
+      "anchor": "https://www.scienceabc.com/nature/universe/what-is-the-great-filter",
+      "target": "https://www.scienceabc.com/nature/universe/what-is-the-great-filter",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51.md",
-      "anchor": "https://en.wikipedia.org/wiki/Fermi\\_paradox",
-      "target": "https://en.wikipedia.org/wiki/Fermi_paradox",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51.md",
-      "anchor": "https://sentinelmission.org/blog/what-is-the-fermi-paradox/",
-      "target": "https://sentinelmission.org/blog/what-is-the-fermi-paradox/",
+      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_great_filter_survival_bottleneck_64a236.md",
+      "anchor": "https://crln.acrl.org/index.php/crlnews/article/view/20023",
+      "target": "https://crln.acrl.org/index.php/crlnews/article/view/20023",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51.md",
-      "anchor": "https://centralconcepts.org/en/concepts/fermi-paradox/",
-      "target": "https://centralconcepts.org/en/concepts/fermi-paradox/",
+      "anchor": "https://www.technospermia.com/blog/extraterrestrial-life-search-seti",
+      "target": "https://www.technospermia.com/blog/extraterrestrial-life-search-seti",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51.md",
-      "anchor": "https://www.seti.org/research/seti-101/fermi-paradox/",
-      "target": "https://www.seti.org/research/seti-101/fermi-paradox/",
+      "anchor": "https://www.techtimes.com/articles/321619/20260726/alma-telescope-finds-seti-has-searched-21-times-more-stars-anyone-knew.htm",
+      "target": "https://www.techtimes.com/articles/321619/20260726/alma-telescope-finds-seti-has-searched-21-times-more-stars-anyone-knew.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51.md",
-      "anchor": "https://iopscience.iop.org/article/10.3847/2041-8213/ab133a",
-      "target": "https://iopscience.iop.org/article/10.3847/2041-8213/ab133a",
+      "anchor": "https://www.livescience.com/space/extraterrestrial-life/2-trillion-stars-and-no-one-home-largest-ever-search-for-alien-intelligence-turns-up-empty-but-leaves-astronomers-hopeful",
+      "target": "https://www.livescience.com/space/extraterrestrial-life/2-trillion-stars-and-no-one-home-largest-ever-search-for-alien-intelligence-turns-up-empty-but-leaves-astronomers-hopeful",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51.md",
-      "anchor": "https://arquivo.pt/wayback/20250303153729id\\_/https://www.britannica.com/science/fermi-paradox",
-      "target": "https://arquivo.pt/wayback/20250303153729id_/https://www.britannica.com/science/fermi-paradox",
+      "anchor": "https://link.springer.com/10.1007/3-540-54752-5\\_227",
+      "target": "https://link.springer.com/10.1007/3-540-54752-5_227",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51.md",
-      "anchor": "https://www.britannica.com/science/fermi-paradox",
-      "target": "https://www.britannica.com/science/fermi-paradox",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51.md",
-      "anchor": "https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/social-science-perspective-on-the-fermi-paradox/449E3C7859EEB602974F25B3E1481E03",
-      "target": "https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/social-science-perspective-on-the-fermi-paradox/449E3C7859EEB602974F25B3E1481E03",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51.md",
-      "anchor": "https://stemplaylab.substack.com/p/the-fermi-paradox-9-leading",
-      "target": "https://stemplaylab.substack.com/p/the-fermi-paradox-9-leading",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51.md",
-      "anchor": "https://stellarnomads.com/fermi-paradox/",
-      "target": "https://stellarnomads.com/fermi-paradox/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_Fermi_Paradox_competing_explan_c8c6c8_seti_search_completeness_5a2e51.md",
-      "anchor": "https://discoverwildscience.com/the-fermi-paradox-explained-why-havent-we-found-aliens-yet-4-341518/",
-      "target": "https://discoverwildscience.com/the-fermi-paradox-explained-why-havent-we-found-aliens-yet-4-341518/",
+      "anchor": "https://www.proceedings.com/083077-0003.html",
+      "target": "https://www.proceedings.com/083077-0003.html",
       "generic": false,
       "probable_mismatch": false
     }
   ],
   "generic_anchor_total": 0,
   "probable_mismatch_total": 1,
-  "overoptimized_anchors": {
-    "https://arquivo.pt/wayback/20250303153729id\\_/https://www.britannica.com/science/fermi-paradox": [
-      "https://arquivo.pt/wayback/20250303153729id_/https://www.britannica.com/science/Fermi-paradox",
-      "https://arquivo.pt/wayback/20250303153729id_/https://www.britannica.com/science/fermi-paradox"
-    ],
-    "https://www.britannica.com/science/fermi-paradox": [
-      "https://www.britannica.com/science/Fermi-paradox",
-      "https://www.britannica.com/science/fermi-paradox"
-    ]
-  },
-  "overoptimized_anchor_total": 2,
+  "overoptimized_anchors": {},
+  "overoptimized_anchor_total": 0,
   "rule": {
     "generic_vocabulary": [
       "click here",

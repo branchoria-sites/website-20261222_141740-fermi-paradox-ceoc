@@ -3,7 +3,7 @@ layout: default
 title: "Affiliate & AI Disclosure"
 permalink: /disclosure/
 description: "How this site uses AI assistance and affiliate links."
-last_modified_at: "2026-12-23 01:29:05"
+last_modified_at: "2026-12-24 00:44:21"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -16,7 +16,7 @@ toc_items:
     text: "Editorial independence"
     id: "editorial-independence"
 ---
-Pages are researched and written with AI assistance and may contain errors. Some outbound links may earn Fermi Paradox a commission.
+Pages are researched and written with AI assistance and may contain errors. Some outbound links may earn Cosmic Silence a commission.
 
 ## AI assistance
 
@@ -24,7 +24,7 @@ Research, drafting and page assembly are assisted by AI tools, followed by autom
 
 ## Affiliate links
 
-Some outbound links are affiliate links, meaning the site may earn a commission on qualifying purchases made after clicking them, at no additional cost to you. As an Amazon Associate, Fermi Paradox earns from qualifying purchases. Some eBay links on this page may earn a commission through the eBay Partner Network.
+Some outbound links are affiliate links, meaning the site may earn a commission on qualifying purchases made after clicking them, at no additional cost to you. As an Amazon Associate, Cosmic Silence earns from qualifying purchases. Some eBay links on this page may earn a commission through the eBay Partner Network.
 
 ## Editorial independence
 
